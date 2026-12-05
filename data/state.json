@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T00:57:43.344Z",
+  "updatedAt": "2026-12-05T07:29:22.838Z",
   "endpoints": {
     "c926ec76-812d-4877-b8cd-10f16272aeba": {
       "launchedAt": null,
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:37.396Z",
       "latest": {
-        "id": "3b890046-6204-4f3d-b2ab-3867411309b4",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "2b5c603e-323f-4fcd-a348-5aa7b3cb1f02",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "c926ec76-812d-4877-b8cd-10f16272aeba",
         "targetId": "014f6ae8-f8af-4234-9976-8e1b4ecbb511",
         "targetName": "국민행복카드",
@@ -27,10 +27,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 493,
+        "responseMs": 846,
         "errorMessage": null,
-        "comparedCheckId": "18ba892b-1423-4849-9d0a-377d620269da",
-        "comparedAt": "2026-12-02T21:35:33.502Z",
+        "comparedCheckId": "3b890046-6204-4f3d-b2ab-3867411309b4",
+        "comparedAt": "2026-12-04T00:57:42.410Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -46,11 +46,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:42.410Z"
+        "createdAt": "2026-12-05T07:29:22.570Z"
       },
       "lastSuccessful": {
-        "checkId": "3b890046-6204-4f3d-b2ab-3867411309b4",
-        "createdAt": "2026-12-04T00:57:42.410Z",
+        "checkId": "2b5c603e-323f-4fcd-a348-5aa7b3cb1f02",
+        "createdAt": "2026-12-05T07:29:22.570Z",
         "hash": "e2a8fe37e407d5b21df0e0cb5fd69131d17c444721451fbef82121521c905154",
         "tokens": [
           {
@@ -14321,8 +14321,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:37.582Z",
       "latest": {
-        "id": "9e03583c-90b7-4c3e-a0e2-b4fb6f2f3a98",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "e4e0a8c2-dc16-48ba-9016-d1d95099e8c7",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "7b6cf907-d2fc-4161-a9c1-7327da1b8c12",
         "targetId": "014f6ae8-f8af-4234-9976-8e1b4ecbb511",
         "targetName": "국민행복카드",
@@ -14341,10 +14341,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1287,
+        "responseMs": 750,
         "errorMessage": null,
-        "comparedCheckId": "32898bc6-f7cf-44e6-8912-0d58995362b6",
-        "comparedAt": "2026-12-02T21:35:33.535Z",
+        "comparedCheckId": "9e03583c-90b7-4c3e-a0e2-b4fb6f2f3a98",
+        "comparedAt": "2026-12-04T00:57:43.343Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -14360,11 +14360,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:43.343Z"
+        "createdAt": "2026-12-05T07:29:22.759Z"
       },
       "lastSuccessful": {
-        "checkId": "9e03583c-90b7-4c3e-a0e2-b4fb6f2f3a98",
-        "createdAt": "2026-12-04T00:57:43.343Z",
+        "checkId": "e4e0a8c2-dc16-48ba-9016-d1d95099e8c7",
+        "createdAt": "2026-12-05T07:29:22.759Z",
         "hash": "18ebf7c1dcc9f4fec638fd7a05f48cc9e29e8989dc3c09267140a94a232a1957",
         "tokens": [
           {
@@ -16060,8 +16060,8 @@
       "liveCompletedAt": "2026-11-12T07:00:46.077Z",
       "lastChangedAt": "2026-12-01T15:53:37.831Z",
       "latest": {
-        "id": "7ece165b-34fd-406d-b3d6-714822ae3d52",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "c866cc2b-e6dd-423d-93a1-fec1a6e8d86c",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "01ed00fd-e36a-480d-ab73-d80aaab6cb65",
         "targetId": "03bb23e7-bb86-4574-8e13-1b46baece17c",
         "targetName": "트래블러스 체크카드",
@@ -16080,10 +16080,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">트래블러스 체크카드, 이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 541,
+        "responseMs": 918,
         "errorMessage": null,
-        "comparedCheckId": "298bbecd-e0b7-42e4-b63f-a9b99cbb8b5b",
-        "comparedAt": "2026-12-02T21:35:33.679Z",
+        "comparedCheckId": "7ece165b-34fd-406d-b3d6-714822ae3d52",
+        "comparedAt": "2026-12-04T00:57:42.034Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -16099,11 +16099,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:42.034Z"
+        "createdAt": "2026-12-05T07:29:22.211Z"
       },
       "lastSuccessful": {
-        "checkId": "7ece165b-34fd-406d-b3d6-714822ae3d52",
-        "createdAt": "2026-12-04T00:57:42.034Z",
+        "checkId": "c866cc2b-e6dd-423d-93a1-fec1a6e8d86c",
+        "createdAt": "2026-12-05T07:29:22.211Z",
         "hash": "8dc3dbb716bb0d6d1e33ecf14a961805ba3f1ebafde81f18df0373de78991d39",
         "tokens": [
           {
@@ -30924,8 +30924,8 @@
       "liveCompletedAt": "2026-11-12T07:00:46.777Z",
       "lastChangedAt": "2026-12-01T15:53:37.877Z",
       "latest": {
-        "id": "79c0551f-4e66-4eae-bd8c-675c93265f24",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "0036ce59-d926-4107-ac49-861355dd7712",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "db9539a0-6221-4363-9eb5-708ca00e4f35",
         "targetId": "03bb23e7-bb86-4574-8e13-1b46baece17c",
         "targetName": "트래블러스 체크카드",
@@ -30944,10 +30944,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">트래블러스 체크카드, 이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 516,
+        "responseMs": 520,
         "errorMessage": null,
-        "comparedCheckId": "dd2f75b2-ff56-446e-bef0-b525469654ec",
-        "comparedAt": "2026-12-02T21:35:33.105Z",
+        "comparedCheckId": "79c0551f-4e66-4eae-bd8c-675c93265f24",
+        "comparedAt": "2026-12-04T00:57:42.211Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -30963,11 +30963,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:42.211Z"
+        "createdAt": "2026-12-05T07:29:21.994Z"
       },
       "lastSuccessful": {
-        "checkId": "79c0551f-4e66-4eae-bd8c-675c93265f24",
-        "createdAt": "2026-12-04T00:57:42.211Z",
+        "checkId": "0036ce59-d926-4107-ac49-861355dd7712",
+        "createdAt": "2026-12-05T07:29:21.994Z",
         "hash": "941fb69694b01cbb97e45a2adb9a948986f20f75dc7be9a990d9a31caa2bf6d0",
         "tokens": [
           {
@@ -34498,8 +34498,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:33.864Z",
       "latest": {
-        "id": "db4b3f35-d371-4292-9ea7-5c7cf87ef689",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "6b33b9f5-02d6-4623-ac5f-2ebad14409b3",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "8fbc38b1-9e91-48b5-b48c-6a8b52dea42c",
         "targetId": "11160efa-eca7-4b83-a8db-13cea9e8e74e",
         "targetName": "HERITAGE Classic(할인형)",
@@ -34518,10 +34518,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 410,
+        "responseMs": 1040,
         "errorMessage": null,
-        "comparedCheckId": "796481b5-117b-4e04-b92a-d769b7b01d16",
-        "comparedAt": "2026-12-02T21:35:31.625Z",
+        "comparedCheckId": "db4b3f35-d371-4292-9ea7-5c7cf87ef689",
+        "comparedAt": "2026-12-04T00:57:39.129Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -34537,11 +34537,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:39.129Z"
+        "createdAt": "2026-12-05T07:29:19.890Z"
       },
       "lastSuccessful": {
-        "checkId": "db4b3f35-d371-4292-9ea7-5c7cf87ef689",
-        "createdAt": "2026-12-04T00:57:39.129Z",
+        "checkId": "6b33b9f5-02d6-4623-ac5f-2ebad14409b3",
+        "createdAt": "2026-12-05T07:29:19.890Z",
         "hash": "05f9b8446cf1a18c374f27d09c2a8635a4b2b1f9714ead8549d42fbe2d849974",
         "tokens": [
           {
@@ -49272,8 +49272,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:35.093Z",
       "latest": {
-        "id": "6503cb00-5c21-41e5-b1b4-d40891671676",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "f639fba0-fb5e-4040-8d92-d020b9abf2d5",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "3a605dd0-af28-4d8f-a524-841baf470b44",
         "targetId": "11160efa-eca7-4b83-a8db-13cea9e8e74e",
         "targetName": "HERITAGE Classic(할인형)",
@@ -49292,10 +49292,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 902,
+        "responseMs": 959,
         "errorMessage": null,
-        "comparedCheckId": "0759d184-1dc9-43fe-a66c-32f04e871fe9",
-        "comparedAt": "2026-12-02T21:35:31.141Z",
+        "comparedCheckId": "6503cb00-5c21-41e5-b1b4-d40891671676",
+        "comparedAt": "2026-12-04T00:57:39.715Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -49311,11 +49311,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:39.715Z"
+        "createdAt": "2026-12-05T07:29:19.987Z"
       },
       "lastSuccessful": {
-        "checkId": "6503cb00-5c21-41e5-b1b4-d40891671676",
-        "createdAt": "2026-12-04T00:57:39.715Z",
+        "checkId": "f639fba0-fb5e-4040-8d92-d020b9abf2d5",
+        "createdAt": "2026-12-05T07:29:19.987Z",
         "hash": "8663e5bd79582c8f4805df0823d5d22ed45f8976a4918c833864e9555fd6aed6",
         "tokens": [
           {
@@ -51161,8 +51161,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": null,
       "latest": {
-        "id": "8d26a0df-6f46-4cca-875b-8d0cb78850ff",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "10850a75-2362-445e-8972-78781a6831b7",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "eb3ccb9d-1f8c-4db8-9ee9-55712c3dc236",
         "targetId": "1a7f1c8f-4886-4d1c-9138-187a927b5984",
         "targetName": "BeV Ⅲ 카드",
@@ -51181,7 +51181,7 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "NOT_APPLICABLE",
-        "responseMs": 498,
+        "responseMs": 349,
         "errorMessage": null,
         "comparedCheckId": null,
         "comparedAt": null,
@@ -51200,7 +51200,7 @@
             "message": "페이지 오픈 대기 중입니다."
           }
         ],
-        "createdAt": "2026-12-04T00:57:40.213Z"
+        "createdAt": "2026-12-05T07:29:20.016Z"
       },
       "lastSuccessful": null
     },
@@ -51209,8 +51209,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:34.840Z",
       "latest": {
-        "id": "16e8076c-6b05-48d2-be69-68d8aa6811c5",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "99e0507d-0f29-4202-b871-b0bdc04e938c",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "19d614e270d3eff5121073206cce5ab8",
         "targetId": "1a7f1c8f-4886-4d1c-9138-187a927b5984",
         "targetName": "BeV Ⅲ 카드",
@@ -51229,10 +51229,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1357,
+        "responseMs": 1268,
         "errorMessage": null,
-        "comparedCheckId": "ed478e98-66ca-476c-b278-5816558057d7",
-        "comparedAt": "2026-12-02T21:35:32.649Z",
+        "comparedCheckId": "16e8076c-6b05-48d2-be69-68d8aa6811c5",
+        "comparedAt": "2026-12-04T00:57:41.415Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -51248,11 +51248,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:41.415Z"
+        "createdAt": "2026-12-05T07:29:21.224Z"
       },
       "lastSuccessful": {
-        "checkId": "16e8076c-6b05-48d2-be69-68d8aa6811c5",
-        "createdAt": "2026-12-04T00:57:41.415Z",
+        "checkId": "99e0507d-0f29-4202-b871-b0bdc04e938c",
+        "createdAt": "2026-12-05T07:29:21.224Z",
         "hash": "66391e2254917f35f84f5187549afc4333cac8888a1d6a9290eca82b124c77b6",
         "tokens": [
           {
@@ -65958,8 +65958,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": null,
       "latest": {
-        "id": "bbe52252-33a0-4186-a2c3-d29c7e39ad13",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "b592b40e-a4e9-4ad7-b575-35339d87bb33",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "52619742-f91b-43b9-8ef3-8cb08631642e",
         "targetId": "1a7f1c8f-4886-4d1c-9138-187a927b5984",
         "targetName": "BeV Ⅲ 카드",
@@ -65978,7 +65978,7 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "NOT_APPLICABLE",
-        "responseMs": 188,
+        "responseMs": 361,
         "errorMessage": null,
         "comparedCheckId": null,
         "comparedAt": null,
@@ -65997,7 +65997,7 @@
             "message": "페이지 오픈 대기 중입니다."
           }
         ],
-        "createdAt": "2026-12-04T00:57:40.214Z"
+        "createdAt": "2026-12-05T07:29:20.288Z"
       },
       "lastSuccessful": null
     },
@@ -66006,8 +66006,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:35.871Z",
       "latest": {
-        "id": "00583f6d-8f11-448b-a95b-5e5cb882c169",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "c934a287-5bdb-4243-944c-e7bdc100dc5c",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "374ae896ab07fb4b7c98af6100c41f92",
         "targetId": "1a7f1c8f-4886-4d1c-9138-187a927b5984",
         "targetName": "BeV Ⅲ 카드",
@@ -66026,10 +66026,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 559,
+        "responseMs": 891,
         "errorMessage": null,
-        "comparedCheckId": "e9015eac-f57a-45fc-bea0-0776e690a818",
-        "comparedAt": "2026-12-02T21:35:32.140Z",
+        "comparedCheckId": "00583f6d-8f11-448b-a95b-5e5cb882c169",
+        "comparedAt": "2026-12-04T00:57:40.799Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -66045,11 +66045,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:40.799Z"
+        "createdAt": "2026-12-05T07:29:20.893Z"
       },
       "lastSuccessful": {
-        "checkId": "00583f6d-8f11-448b-a95b-5e5cb882c169",
-        "createdAt": "2026-12-04T00:57:40.799Z",
+        "checkId": "c934a287-5bdb-4243-944c-e7bdc100dc5c",
+        "createdAt": "2026-12-05T07:29:20.893Z",
         "hash": "667a4a22c5bf22372302db9426ce8cddcbe41400167f502eec1ad3ee918e7a22",
         "tokens": [
           {
@@ -67745,8 +67745,8 @@
       "liveCompletedAt": "2026-11-26T08:03:01.751Z",
       "lastChangedAt": "2026-12-01T15:53:29.679Z",
       "latest": {
-        "id": "0892a857-61ed-4293-96a3-55f0a822c8f4",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "4fef9b1f-6a5a-4356-a692-4c372a28b6d0",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "51572952-d474-4b43-9b5b-4e00ccf2a9ba",
         "targetId": "2fb8b880-93e1-4958-b06b-0e4c1919ec75",
         "targetName": "NEED Edu카드",
@@ -67765,10 +67765,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">NEED Edu 카드, 이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 1276,
+        "responseMs": 775,
         "errorMessage": null,
-        "comparedCheckId": "bf7f2ba8-3a6b-4848-9646-5ed69ada1ec8",
-        "comparedAt": "2026-12-02T21:35:26.840Z",
+        "comparedCheckId": "0892a857-61ed-4293-96a3-55f0a822c8f4",
+        "comparedAt": "2026-12-04T00:57:35.321Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -67784,11 +67784,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:35.321Z"
+        "createdAt": "2026-12-05T07:29:15.591Z"
       },
       "lastSuccessful": {
-        "checkId": "0892a857-61ed-4293-96a3-55f0a822c8f4",
-        "createdAt": "2026-12-04T00:57:35.321Z",
+        "checkId": "4fef9b1f-6a5a-4356-a692-4c372a28b6d0",
+        "createdAt": "2026-12-05T07:29:15.591Z",
         "hash": "a10d6463ae3b1314d033e5d983ae05f460929fb41b5290c0fc90a62895252f11",
         "tokens": [
           {
@@ -81264,8 +81264,8 @@
       "liveCompletedAt": "2026-11-26T08:03:02.108Z",
       "lastChangedAt": "2026-12-01T15:53:31.012Z",
       "latest": {
-        "id": "1d9f4851-efee-4b5d-92a3-072de5f2436c",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "c5a75a2a-c1bd-42fe-b8ea-1377688eb615",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "83cb96fd-4bfc-4f6a-9dfb-9833b941448e",
         "targetId": "2fb8b880-93e1-4958-b06b-0e4c1919ec75",
         "targetName": "NEED Edu카드",
@@ -81284,10 +81284,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">NEED Edu 카드, <br>이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 424,
+        "responseMs": 1027,
         "errorMessage": null,
-        "comparedCheckId": "8fe54cfe-4410-4b39-b140-355dcab05ad8",
-        "comparedAt": "2026-12-02T21:35:27.036Z",
+        "comparedCheckId": "1d9f4851-efee-4b5d-92a3-072de5f2436c",
+        "comparedAt": "2026-12-04T00:57:34.541Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -81303,11 +81303,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:34.541Z"
+        "createdAt": "2026-12-05T07:29:15.966Z"
       },
       "lastSuccessful": {
-        "checkId": "1d9f4851-efee-4b5d-92a3-072de5f2436c",
-        "createdAt": "2026-12-04T00:57:34.541Z",
+        "checkId": "c5a75a2a-c1bd-42fe-b8ea-1377688eb615",
+        "createdAt": "2026-12-05T07:29:15.966Z",
         "hash": "b2d7ce93276327f43db4cc7caf5c9ad4ff43e838e28c4daec613b95020e33dbd",
         "tokens": [
           {
@@ -83518,8 +83518,8 @@
       "liveCompletedAt": "2026-11-16T06:11:43.539Z",
       "lastChangedAt": "2026-12-01T15:53:32.261Z",
       "latest": {
-        "id": "35b7712d-f886-4e30-a1cb-9dda31b97695",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "10544d14-dd59-4027-86c8-ef3dfa9642f2",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "70e8f0ed-244e-480d-b5de-ce9e698c2652",
         "targetId": "6bf242ce-9823-4510-bb63-e9bd0c5ee0ba",
         "targetName": "My WE:SH 카드",
@@ -83538,10 +83538,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">My WE:SH 카드, 이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 1053,
+        "responseMs": 840,
         "errorMessage": null,
-        "comparedCheckId": "61f15e33-5ba5-4d86-9e4c-6fc4549bd472",
-        "comparedAt": "2026-12-02T21:35:29.069Z",
+        "comparedCheckId": "35b7712d-f886-4e30-a1cb-9dda31b97695",
+        "comparedAt": "2026-12-04T00:57:37.429Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -83557,11 +83557,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:37.429Z"
+        "createdAt": "2026-12-05T07:29:17.045Z"
       },
       "lastSuccessful": {
-        "checkId": "35b7712d-f886-4e30-a1cb-9dda31b97695",
-        "createdAt": "2026-12-04T00:57:37.429Z",
+        "checkId": "10544d14-dd59-4027-86c8-ef3dfa9642f2",
+        "createdAt": "2026-12-05T07:29:17.045Z",
         "hash": "91400d9f0867ee6b5aeb26dc04def4189b268a031b1da49c36d823c3c0dd8e7c",
         "tokens": [
           {
@@ -97527,8 +97527,8 @@
       "liveCompletedAt": "2026-11-16T06:11:44.396Z",
       "lastChangedAt": "2026-12-01T15:53:32.905Z",
       "latest": {
-        "id": "6e294830-65a7-4ea8-8ef5-10913de5e0b5",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "6a59c3dd-61dd-411e-b814-3067563294e2",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "8ebd43ae-830a-4ea9-89a8-db087f92b159",
         "targetId": "6bf242ce-9823-4510-bb63-e9bd0c5ee0ba",
         "targetName": "My WE:SH 카드",
@@ -97547,10 +97547,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">My WE:SH 카드, 이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 1071,
+        "responseMs": 1529,
         "errorMessage": null,
-        "comparedCheckId": "70e1d79b-433f-4bff-a5b0-0cd45fdcc84f",
-        "comparedAt": "2026-12-02T21:35:28.461Z",
+        "comparedCheckId": "6e294830-65a7-4ea8-8ef5-10913de5e0b5",
+        "comparedAt": "2026-12-04T00:57:38.084Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -97566,11 +97566,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:38.084Z"
+        "createdAt": "2026-12-05T07:29:18.071Z"
       },
       "lastSuccessful": {
-        "checkId": "6e294830-65a7-4ea8-8ef5-10913de5e0b5",
-        "createdAt": "2026-12-04T00:57:38.084Z",
+        "checkId": "6a59c3dd-61dd-411e-b814-3067563294e2",
+        "createdAt": "2026-12-05T07:29:18.071Z",
         "hash": "7d44516a7dacbb9f60be453cb209f0ae3eb100261d71725edd74f42d6018984d",
         "tokens": [
           {
@@ -100321,8 +100321,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:27.629Z",
       "latest": {
-        "id": "47e98d09-c89a-4b75-9e22-d0670737a7a9",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "e116c3eb-33b4-41e7-a72f-e1c87e15075b",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "64453981-5ab0-4e5f-ad30-9e8f9102413d",
         "targetId": "6c97d1ef-282c-421a-a4e8-2094a212838e",
         "targetName": "ALL point 카드",
@@ -100341,10 +100341,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 2197,
+        "responseMs": 1308,
         "errorMessage": null,
-        "comparedCheckId": "28d7e11e-df9e-464c-b783-f604588c62df",
-        "comparedAt": "2026-12-02T21:35:24.323Z",
+        "comparedCheckId": "47e98d09-c89a-4b75-9e22-d0670737a7a9",
+        "comparedAt": "2026-12-04T00:57:32.374Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -100360,11 +100360,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:32.374Z"
+        "createdAt": "2026-12-05T07:29:12.944Z"
       },
       "lastSuccessful": {
-        "checkId": "47e98d09-c89a-4b75-9e22-d0670737a7a9",
-        "createdAt": "2026-12-04T00:57:32.374Z",
+        "checkId": "e116c3eb-33b4-41e7-a72f-e1c87e15075b",
+        "createdAt": "2026-12-05T07:29:12.944Z",
         "hash": "57785428a6c140a7c00e2ec35628e4bc52ecde23d5aa3f8717c4e8962f0a1aa4",
         "tokens": [
           {
@@ -114245,8 +114245,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:27.681Z",
       "latest": {
-        "id": "cb8ed420-cb44-4be2-b5ea-b6d811a23384",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "6b7ea759-fe0c-410e-8939-c1c6bdbada5a",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "1c5ac6ba-dd55-4713-af80-eda4dac245f7",
         "targetId": "6c97d1ef-282c-421a-a4e8-2094a212838e",
         "targetName": "ALL point 카드",
@@ -114265,10 +114265,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1834,
+        "responseMs": 1767,
         "errorMessage": null,
-        "comparedCheckId": "636c6d27-7c66-47de-84c9-a0597e6cb2da",
-        "comparedAt": "2026-12-02T21:35:24.522Z",
+        "comparedCheckId": "cb8ed420-cb44-4be2-b5ea-b6d811a23384",
+        "comparedAt": "2026-12-04T00:57:31.956Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -114284,11 +114284,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:31.956Z"
+        "createdAt": "2026-12-05T07:29:13.240Z"
       },
       "lastSuccessful": {
-        "checkId": "cb8ed420-cb44-4be2-b5ea-b6d811a23384",
-        "createdAt": "2026-12-04T00:57:31.956Z",
+        "checkId": "6b7ea759-fe0c-410e-8939-c1c6bdbada5a",
+        "createdAt": "2026-12-05T07:29:13.240Z",
         "hash": "f0fa75c14f849d268285101aa170cdae74cdf9ebd176a8a6d080271c02e102db",
         "tokens": [
           {
@@ -116189,8 +116189,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": null,
       "latest": {
-        "id": "1257e130-46be-47cc-a0c6-94a2590470af",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "eda2e1fa-6e83-4d74-81cc-0141d18aaf1e",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "de405dc7-0a5c-4d1e-9d93-1028db2686c8",
         "targetId": "763c388b-d1bd-4949-9a3f-4fbabe4d3c37",
         "targetName": "서비스",
@@ -116209,7 +116209,7 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "NOT_APPLICABLE",
-        "responseMs": 504,
+        "responseMs": 523,
         "errorMessage": null,
         "comparedCheckId": null,
         "comparedAt": null,
@@ -116228,7 +116228,7 @@
             "message": "페이지 오픈 대기 중입니다."
           }
         ],
-        "createdAt": "2026-12-04T00:57:42.628Z"
+        "createdAt": "2026-12-05T07:29:22.627Z"
       },
       "lastSuccessful": null
     },
@@ -116237,8 +116237,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:37.986Z",
       "latest": {
-        "id": "51c5bdea-c77f-4708-8775-f9c09276b886",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "9684a1d6-c20d-45d2-b60c-659aef6a93e1",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "ccd04d1d7fbc346be2a4dd4dd93069c1",
         "targetId": "763c388b-d1bd-4949-9a3f-4fbabe4d3c37",
         "targetName": "서비스",
@@ -116257,10 +116257,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 365,
+        "responseMs": 360,
         "errorMessage": null,
-        "comparedCheckId": "da10c489-e1b6-4ab5-a1cd-253b38e6e028",
-        "comparedAt": "2026-12-02T21:35:33.969Z",
+        "comparedCheckId": "51c5bdea-c77f-4708-8775-f9c09276b886",
+        "comparedAt": "2026-12-04T00:57:42.627Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -116276,11 +116276,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:42.627Z"
+        "createdAt": "2026-12-05T07:29:22.626Z"
       },
       "lastSuccessful": {
-        "checkId": "51c5bdea-c77f-4708-8775-f9c09276b886",
-        "createdAt": "2026-12-04T00:57:42.627Z",
+        "checkId": "9684a1d6-c20d-45d2-b60c-659aef6a93e1",
+        "createdAt": "2026-12-05T07:29:22.626Z",
         "hash": "fd6fe377c1215917bf56c4a43a0ddd0d60a9638def50ad075dc0b446479ca92b",
         "tokens": [
           {
@@ -128516,8 +128516,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": null,
       "latest": {
-        "id": "b3cccc83-1c94-49d0-8390-4968a983cd5e",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "3cad8f78-0b3f-4e87-b6de-6d3f2d758d4c",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "45b57bad17f4bbfdb5cc5db4399d6aff",
         "targetId": "855f0b69537a077bfaa438388fac9a6e",
         "targetName": "이벤트 10월",
@@ -128536,7 +128536,7 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "NOT_APPLICABLE",
-        "responseMs": 187,
+        "responseMs": 134,
         "errorMessage": null,
         "comparedCheckId": null,
         "comparedAt": null,
@@ -128555,7 +128555,7 @@
             "message": "페이지 오픈 대기 중입니다."
           }
         ],
-        "createdAt": "2026-12-04T00:57:42.815Z"
+        "createdAt": "2026-12-05T07:29:22.761Z"
       },
       "lastSuccessful": null
     },
@@ -128564,8 +128564,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": null,
       "latest": {
-        "id": "7b53298e-57e5-4f7a-858a-1d2ccc1dd8c6",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "50747d6b-b4d7-46e5-8bc0-25c7c8153ecb",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "b7f29a5a39ab16895d268b8da1abe58b",
         "targetId": "855f0b69537a077bfaa438388fac9a6e",
         "targetName": "이벤트 10월",
@@ -128584,7 +128584,7 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "NOT_APPLICABLE",
-        "responseMs": 183,
+        "responseMs": 132,
         "errorMessage": null,
         "comparedCheckId": null,
         "comparedAt": null,
@@ -128603,7 +128603,7 @@
             "message": "페이지 오픈 대기 중입니다."
           }
         ],
-        "createdAt": "2026-12-04T00:57:42.811Z"
+        "createdAt": "2026-12-05T07:29:22.838Z"
       },
       "lastSuccessful": null
     },
@@ -128612,8 +128612,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:35.034Z",
       "latest": {
-        "id": "2c88afbc-ee89-4b81-b43d-789510af80ad",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "9d46bbb4-62c3-4195-a243-4d04d0a31e99",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "1bdbffb4-b7ee-441d-acbb-c11aa778a231",
         "targetId": "a21ecf12-1a64-40d4-855d-b6f1b81a8ba8",
         "targetName": "HERITAGE Classic(스카이패스형)",
@@ -128632,10 +128632,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1763,
+        "responseMs": 374,
         "errorMessage": null,
-        "comparedCheckId": "e77d9f7f-8bb8-458b-9e79-443189b28f20",
-        "comparedAt": "2026-12-02T21:35:31.118Z",
+        "comparedCheckId": "2c88afbc-ee89-4b81-b43d-789510af80ad",
+        "comparedAt": "2026-12-04T00:57:40.968Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -128651,11 +128651,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:40.968Z"
+        "createdAt": "2026-12-05T07:29:19.517Z"
       },
       "lastSuccessful": {
-        "checkId": "2c88afbc-ee89-4b81-b43d-789510af80ad",
-        "createdAt": "2026-12-04T00:57:40.968Z",
+        "checkId": "9d46bbb4-62c3-4195-a243-4d04d0a31e99",
+        "createdAt": "2026-12-05T07:29:19.517Z",
         "hash": "b0720080be40d8c2c4611400d005e14655647009809d35cc3cc1693aac4ef895",
         "tokens": [
           {
@@ -143531,8 +143531,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:35.069Z",
       "latest": {
-        "id": "e837c499-5e27-49a0-9117-c7e651d2d603",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "8a7f877f-7a0c-4839-9d1c-97f5d951988d",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "78383cd1-8504-4fd8-b0b4-4fbc3635b01e",
         "targetId": "a21ecf12-1a64-40d4-855d-b6f1b81a8ba8",
         "targetName": "HERITAGE Classic(스카이패스형)",
@@ -143551,10 +143551,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 466,
+        "responseMs": 394,
         "errorMessage": null,
-        "comparedCheckId": "95df9435-00fb-42f2-bfe8-0a53a17ada05",
-        "comparedAt": "2026-12-02T21:35:31.236Z",
+        "comparedCheckId": "e837c499-5e27-49a0-9117-c7e651d2d603",
+        "comparedAt": "2026-12-04T00:57:40.026Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -143570,11 +143570,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:40.026Z"
+        "createdAt": "2026-12-05T07:29:19.927Z"
       },
       "lastSuccessful": {
-        "checkId": "e837c499-5e27-49a0-9117-c7e651d2d603",
-        "createdAt": "2026-12-04T00:57:40.026Z",
+        "checkId": "8a7f877f-7a0c-4839-9d1c-97f5d951988d",
+        "createdAt": "2026-12-05T07:29:19.927Z",
         "hash": "7aa94b8a43d772cf1cdea23d25a4842ec447a5a6d6aafc67d9551deff223144d",
         "tokens": [
           {
@@ -145440,8 +145440,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:28.773Z",
       "latest": {
-        "id": "76af9306-f2fb-414e-b1f7-1b744bf0164e",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "ed7bfa31-3628-4f52-be9b-1e032fa6fc42",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "1a874d68-15d0-4e4c-bd29-6ebecf90e52a",
         "targetId": "a710c22f-7ed7-4f06-9334-abdfff7788ee",
         "targetName": "YOU Prime 카드",
@@ -145460,10 +145460,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1032,
+        "responseMs": 1030,
         "errorMessage": null,
-        "comparedCheckId": "2ba7bc17-e496-4141-aaf6-0a8a0b1bfef9",
-        "comparedAt": "2026-12-02T21:35:25.090Z",
+        "comparedCheckId": "76af9306-f2fb-414e-b1f7-1b744bf0164e",
+        "comparedAt": "2026-12-04T00:57:33.087Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -145479,11 +145479,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:33.087Z"
+        "createdAt": "2026-12-05T07:29:14.080Z"
       },
       "lastSuccessful": {
-        "checkId": "76af9306-f2fb-414e-b1f7-1b744bf0164e",
-        "createdAt": "2026-12-04T00:57:33.087Z",
+        "checkId": "ed7bfa31-3628-4f52-be9b-1e032fa6fc42",
+        "createdAt": "2026-12-05T07:29:14.080Z",
         "hash": "0f7ef12e27e2440e2c140c9869188ce5482690f0b08451ddd0f6e1d836f6086a",
         "tokens": [
           {
@@ -160569,8 +160569,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:28.910Z",
       "latest": {
-        "id": "f0c933ce-657b-4c79-b8d4-fcf6ad3836d8",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "1f7f1d19-5676-4bbc-9d88-87622c1f3898",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "ff46ae32-0a90-4beb-b8e0-4debf4b3b397",
         "targetId": "a710c22f-7ed7-4f06-9334-abdfff7788ee",
         "targetName": "YOU Prime 카드",
@@ -160589,10 +160589,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1249,
+        "responseMs": 940,
         "errorMessage": null,
-        "comparedCheckId": "caa19454-3d54-4cb5-a621-b7b27a18f0ec",
-        "comparedAt": "2026-12-02T21:35:25.152Z",
+        "comparedCheckId": "f0c933ce-657b-4c79-b8d4-fcf6ad3836d8",
+        "comparedAt": "2026-12-04T00:57:33.520Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -160608,11 +160608,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:33.520Z"
+        "createdAt": "2026-12-05T07:29:13.972Z"
       },
       "lastSuccessful": {
-        "checkId": "f0c933ce-657b-4c79-b8d4-fcf6ad3836d8",
-        "createdAt": "2026-12-04T00:57:33.520Z",
+        "checkId": "1f7f1d19-5676-4bbc-9d88-87622c1f3898",
+        "createdAt": "2026-12-05T07:29:13.972Z",
         "hash": "95ba99fa2e8bcdb497ec9f95e1d54b56a37b09724d94e2fe28c86fcf6eb5c301",
         "tokens": [
           {
@@ -162593,8 +162593,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:32.152Z",
       "latest": {
-        "id": "482812cc-db6a-4118-9251-808b52dbb99c",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "b0bcf681-32c2-4261-ba72-f43099c9c2bf",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "eb730105-e4a1-4995-b8bc-5f685b2ba79b",
         "targetId": "ab9fa5b9-3ed4-417d-b62a-b5ec7862e32f",
         "targetName": "WE:SH Travel",
@@ -162613,10 +162613,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1320,
+        "responseMs": 1418,
         "errorMessage": null,
-        "comparedCheckId": "c1419eee-b632-42fe-8013-db67c97e37a9",
-        "comparedAt": "2026-12-02T21:35:27.652Z",
+        "comparedCheckId": "482812cc-db6a-4118-9251-808b52dbb99c",
+        "comparedAt": "2026-12-04T00:57:36.992Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -162632,11 +162632,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:36.992Z"
+        "createdAt": "2026-12-05T07:29:17.459Z"
       },
       "lastSuccessful": {
-        "checkId": "482812cc-db6a-4118-9251-808b52dbb99c",
-        "createdAt": "2026-12-04T00:57:36.992Z",
+        "checkId": "b0bcf681-32c2-4261-ba72-f43099c9c2bf",
+        "createdAt": "2026-12-05T07:29:17.459Z",
         "hash": "4a12cf553d2709fbff9eaaafc91d43294febb589814ac66ae7ab4792b7db8a5a",
         "tokens": [
           {
@@ -177082,8 +177082,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:32.783Z",
       "latest": {
-        "id": "4e07ccaf-485c-4da6-9b2c-719212892a0c",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "aab11b75-05fe-4d5d-b15c-6d85c858a482",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "119352b3-dbfe-4676-88a9-0e3e64d39abc",
         "targetId": "ab9fa5b9-3ed4-417d-b62a-b5ec7862e32f",
         "targetName": "WE:SH Travel",
@@ -177102,10 +177102,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1264,
+        "responseMs": 486,
         "errorMessage": null,
-        "comparedCheckId": "55401594-7e10-4daa-bede-31f97c9fbbf7",
-        "comparedAt": "2026-12-02T21:35:28.377Z",
+        "comparedCheckId": "4e07ccaf-485c-4da6-9b2c-719212892a0c",
+        "comparedAt": "2026-12-04T00:57:37.056Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -177121,11 +177121,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:37.056Z"
+        "createdAt": "2026-12-05T07:29:16.496Z"
       },
       "lastSuccessful": {
-        "checkId": "4e07ccaf-485c-4da6-9b2c-719212892a0c",
-        "createdAt": "2026-12-04T00:57:37.056Z",
+        "checkId": "aab11b75-05fe-4d5d-b15c-6d85c858a482",
+        "createdAt": "2026-12-05T07:29:16.496Z",
         "hash": "6cd9ea5390a4111245bf73150e74bee3a2565a7bd6ca61846c55efe587f46e3d",
         "tokens": [
           {
@@ -178976,8 +178976,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:29.898Z",
       "latest": {
-        "id": "21683672-03a4-44c2-be5b-5319a0f47d16",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "54c30cbd-c149-47d7-adbb-b079dbdc78f0",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "27f46e5f-feab-4c61-9b17-4e82b91c3b1b",
         "targetId": "aee77a45-fdde-4c1f-a82f-419336a1ab18",
         "targetName": "YOU Wish up 카드",
@@ -178996,10 +178996,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1317,
+        "responseMs": 887,
         "errorMessage": null,
-        "comparedCheckId": "986d49e9-926d-4477-81f8-98602d31aac8",
-        "comparedAt": "2026-12-02T21:35:26.696Z",
+        "comparedCheckId": "21683672-03a4-44c2-be5b-5319a0f47d16",
+        "comparedAt": "2026-12-04T00:57:35.085Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -179015,11 +179015,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:35.085Z"
+        "createdAt": "2026-12-05T07:29:15.090Z"
       },
       "lastSuccessful": {
-        "checkId": "21683672-03a4-44c2-be5b-5319a0f47d16",
-        "createdAt": "2026-12-04T00:57:35.085Z",
+        "checkId": "54c30cbd-c149-47d7-adbb-b079dbdc78f0",
+        "createdAt": "2026-12-05T07:29:15.090Z",
         "hash": "3a0a57906f79cbef729d00b2471fe784c30cd1fe65b153e13c2e23acf0167ed2",
         "tokens": [
           {
@@ -193480,8 +193480,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:30.667Z",
       "latest": {
-        "id": "ebe63381-3a23-42fd-8292-9a6e76dab601",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "ba7c7372-a58e-4c9d-a2bf-0e69f1391337",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "65ae2ae0-6609-42a3-aa4a-6a9d9e620da4",
         "targetId": "aee77a45-fdde-4c1f-a82f-419336a1ab18",
         "targetName": "YOU Wish up 카드",
@@ -193500,10 +193500,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 547,
+        "responseMs": 841,
         "errorMessage": null,
-        "comparedCheckId": "432dcf50-206c-40c8-bc23-f46eda99f75d",
-        "comparedAt": "2026-12-02T21:35:26.724Z",
+        "comparedCheckId": "ebe63381-3a23-42fd-8292-9a6e76dab601",
+        "comparedAt": "2026-12-04T00:57:34.455Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -193519,11 +193519,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:34.455Z"
+        "createdAt": "2026-12-05T07:29:15.479Z"
       },
       "lastSuccessful": {
-        "checkId": "ebe63381-3a23-42fd-8292-9a6e76dab601",
-        "createdAt": "2026-12-04T00:57:34.455Z",
+        "checkId": "ba7c7372-a58e-4c9d-a2bf-0e69f1391337",
+        "createdAt": "2026-12-05T07:29:15.479Z",
         "hash": "c738b7b2beab7704eced6b2d33e8073aa07650b021b97809bd5a895d5289f2dd",
         "tokens": [
           {
@@ -195374,8 +195374,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:32.758Z",
       "latest": {
-        "id": "11e7930d-c41b-46f8-a426-38d4920a5934",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "8e7d7e27-bd0b-44df-b924-307cafefe6e6",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "55e07fac-79e6-4ccb-a6c6-38a1519deae8",
         "targetId": "ba3c273b-bf19-44d9-a4ef-c79f1dac16b9",
         "targetName": "굿데이올림카드",
@@ -195394,10 +195394,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 439,
+        "responseMs": 1030,
         "errorMessage": null,
-        "comparedCheckId": "c57a3176-d6f7-493a-b1a2-0302151fadca",
-        "comparedAt": "2026-12-02T21:35:29.480Z",
+        "comparedCheckId": "11e7930d-c41b-46f8-a426-38d4920a5934",
+        "comparedAt": "2026-12-04T00:57:37.568Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -195413,11 +195413,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:37.568Z"
+        "createdAt": "2026-12-05T07:29:18.023Z"
       },
       "lastSuccessful": {
-        "checkId": "11e7930d-c41b-46f8-a426-38d4920a5934",
-        "createdAt": "2026-12-04T00:57:37.568Z",
+        "checkId": "8e7d7e27-bd0b-44df-b924-307cafefe6e6",
+        "createdAt": "2026-12-05T07:29:18.023Z",
         "hash": "72d18596ae130711826500c281a661fe3e1d3f163454bd8a181ba694092577b1",
         "tokens": [
           {
@@ -209773,8 +209773,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:33.223Z",
       "latest": {
-        "id": "ef3a0fb1-3b32-4181-bd23-be3ee399d5e5",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "b7be2d31-00f0-4470-b678-72f8bc3c8209",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "99506875-e7b5-49a6-aa7d-d9ed9e4cf5ba",
         "targetId": "ba3c273b-bf19-44d9-a4ef-c79f1dac16b9",
         "targetName": "굿데이올림카드",
@@ -209793,10 +209793,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 641,
+        "responseMs": 1445,
         "errorMessage": null,
-        "comparedCheckId": "b72a2a2d-3fc5-42f4-bd55-ccd8d81a31dc",
-        "comparedAt": "2026-12-02T21:35:29.958Z",
+        "comparedCheckId": "ef3a0fb1-3b32-4181-bd23-be3ee399d5e5",
+        "comparedAt": "2026-12-04T00:57:37.784Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -209812,11 +209812,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:37.784Z"
+        "createdAt": "2026-12-05T07:29:18.510Z"
       },
       "lastSuccessful": {
-        "checkId": "ef3a0fb1-3b32-4181-bd23-be3ee399d5e5",
-        "createdAt": "2026-12-04T00:57:37.784Z",
+        "checkId": "b7be2d31-00f0-4470-b678-72f8bc3c8209",
+        "createdAt": "2026-12-05T07:29:18.510Z",
         "hash": "ad25bac7386df7ab918daf15e9bbcfcef604153e9ad198c16f6f2f053d211aed",
         "tokens": [
           {
@@ -212087,8 +212087,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:30.632Z",
       "latest": {
-        "id": "0dda4add-54fc-4452-a90e-8c5138ff3bfa",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "68b3c89e-cb41-497f-be8b-9696ad87265f",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "a1c82600-76ec-46e4-93ef-f8bc6778b034",
         "targetId": "bec4c3be-5c44-4585-a6a3-5fc7ffc3a7b0",
         "targetName": "NEED Global 카드",
@@ -212107,10 +212107,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1782,
+        "responseMs": 779,
         "errorMessage": null,
-        "comparedCheckId": "764d6de9-0ff1-43b5-81c6-de471aba3094",
-        "comparedAt": "2026-12-02T21:35:27.513Z",
+        "comparedCheckId": "0dda4add-54fc-4452-a90e-8c5138ff3bfa",
+        "comparedAt": "2026-12-04T00:57:36.301Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -212126,11 +212126,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:36.301Z"
+        "createdAt": "2026-12-05T07:29:15.934Z"
       },
       "lastSuccessful": {
-        "checkId": "0dda4add-54fc-4452-a90e-8c5138ff3bfa",
-        "createdAt": "2026-12-04T00:57:36.301Z",
+        "checkId": "68b3c89e-cb41-497f-be8b-9696ad87265f",
+        "createdAt": "2026-12-05T07:29:15.934Z",
         "hash": "f2a76a08fa386ce129eefeed89d5279ee6455dc007e5502037dfda8b28fd9bb7",
         "tokens": [
           {
@@ -225456,8 +225456,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:30.831Z",
       "latest": {
-        "id": "bb667f70-6511-41dc-94e8-6409cc88557a",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "2bec7174-da40-4407-86d2-43fa262ed882",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "556d6d77-9c95-4b36-9826-ae45ff7b9f6b",
         "targetId": "bec4c3be-5c44-4585-a6a3-5fc7ffc3a7b0",
         "targetName": "NEED Global 카드",
@@ -225476,10 +225476,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1050,
+        "responseMs": 488,
         "errorMessage": null,
-        "comparedCheckId": "bee7af5c-d7c5-4daa-8646-89a408e09b8f",
-        "comparedAt": "2026-12-02T21:35:27.143Z",
+        "comparedCheckId": "bb667f70-6511-41dc-94e8-6409cc88557a",
+        "comparedAt": "2026-12-04T00:57:35.608Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -225495,11 +225495,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:35.608Z"
+        "createdAt": "2026-12-05T07:29:15.984Z"
       },
       "lastSuccessful": {
-        "checkId": "bb667f70-6511-41dc-94e8-6409cc88557a",
-        "createdAt": "2026-12-04T00:57:35.608Z",
+        "checkId": "2bec7174-da40-4407-86d2-43fa262ed882",
+        "createdAt": "2026-12-05T07:29:15.984Z",
         "hash": "79167861b70f02b57ae46b51209c2ead64999e2e314bf8a18f4997b72d6b5cf1",
         "tokens": [
           {
@@ -227340,8 +227340,8 @@
       "liveCompletedAt": "2026-11-12T07:00:45.434Z",
       "lastChangedAt": "2026-12-01T15:53:36.167Z",
       "latest": {
-        "id": "6eb25d61-036f-40ab-9883-c588a6ff5d8c",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "6355eba9-c336-4ec4-947e-ea3ddc840b06",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "c79d4215-7632-4f50-b00d-872fc192fe4a",
         "targetId": "c4fe7b59-3b68-47f8-bbde-6c8701458fac",
         "targetName": "노리2 체크카드(KB Pay)",
@@ -227360,10 +227360,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">노리2 체크카드(KB Pay), 이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 609,
+        "responseMs": 1137,
         "errorMessage": null,
-        "comparedCheckId": "159c974c-57d1-4ee2-ad8d-770fcfa541c7",
-        "comparedAt": "2026-12-02T21:35:33.060Z",
+        "comparedCheckId": "6eb25d61-036f-40ab-9883-c588a6ff5d8c",
+        "comparedAt": "2026-12-04T00:57:41.660Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -227379,11 +227379,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:41.660Z"
+        "createdAt": "2026-12-05T07:29:22.104Z"
       },
       "lastSuccessful": {
-        "checkId": "6eb25d61-036f-40ab-9883-c588a6ff5d8c",
-        "createdAt": "2026-12-04T00:57:41.660Z",
+        "checkId": "6355eba9-c336-4ec4-947e-ea3ddc840b06",
+        "createdAt": "2026-12-05T07:29:22.104Z",
         "hash": "7e3908d47af9c710988a77e1ca323bdc3a2e43451ff4ff1dd037dcd3872697b3",
         "tokens": [
           {
@@ -241604,8 +241604,8 @@
       "liveCompletedAt": "2026-11-12T07:00:46.915Z",
       "lastChangedAt": "2026-12-01T15:53:37.172Z",
       "latest": {
-        "id": "c7431188-740e-4371-b728-22ed8c19057b",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "7526c798-f28c-4fbe-a530-83fbc0bf7700",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "3506bde9-c822-4be3-9f30-31809737af94",
         "targetId": "c4fe7b59-3b68-47f8-bbde-6c8701458fac",
         "targetName": "노리2 체크카드(KB Pay)",
@@ -241624,10 +241624,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">노리2 체크카드(KB Pay), 이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 530,
+        "responseMs": 425,
         "errorMessage": null,
-        "comparedCheckId": "71d03480-9a51-47da-a080-a787dad932ba",
-        "comparedAt": "2026-12-02T21:35:34.121Z",
+        "comparedCheckId": "c7431188-740e-4371-b728-22ed8c19057b",
+        "comparedAt": "2026-12-04T00:57:41.849Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -241643,11 +241643,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:41.849Z"
+        "createdAt": "2026-12-05T07:29:21.436Z"
       },
       "lastSuccessful": {
-        "checkId": "c7431188-740e-4371-b728-22ed8c19057b",
-        "createdAt": "2026-12-04T00:57:41.849Z",
+        "checkId": "7526c798-f28c-4fbe-a530-83fbc0bf7700",
+        "createdAt": "2026-12-05T07:29:21.436Z",
         "hash": "bb179fd9dd82ed7a4d783000384522daf683d0ac74237781b7287b79287979df",
         "tokens": [
           {
@@ -244608,8 +244608,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": null,
       "latest": {
-        "id": "c7647f00-17ad-442d-b6e1-489a271b1a55",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "5fae52b0-9a81-4879-b23c-be2faea033be",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "d7ed54fd-b471-4d4e-8c66-f9b1778028d7",
         "targetId": "c5d297d9-5523-49eb-9b65-340e00f4c55c",
         "targetName": "이벤트 9월",
@@ -244628,7 +244628,7 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "NOT_APPLICABLE",
-        "responseMs": 217,
+        "responseMs": 135,
         "errorMessage": null,
         "comparedCheckId": null,
         "comparedAt": null,
@@ -244647,7 +244647,7 @@
             "message": "페이지 오픈 대기 중입니다."
           }
         ],
-        "createdAt": "2026-12-04T00:57:42.628Z"
+        "createdAt": "2026-12-05T07:29:22.706Z"
       },
       "lastSuccessful": null
     },
@@ -244656,8 +244656,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": null,
       "latest": {
-        "id": "f984c76f-1968-4a0c-9e5c-fe650547ba2a",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "8fa9033f-cda1-40a9-9193-9323a80bbef6",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "ae8ab9e4-6784-4ab8-a84e-0fa75525d559",
         "targetId": "c5d297d9-5523-49eb-9b65-340e00f4c55c",
         "targetName": "이벤트 9월",
@@ -244676,7 +244676,7 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "NOT_APPLICABLE",
-        "responseMs": 504,
+        "responseMs": 135,
         "errorMessage": null,
         "comparedCheckId": null,
         "comparedAt": null,
@@ -244695,7 +244695,7 @@
             "message": "페이지 오픈 대기 중입니다."
           }
         ],
-        "createdAt": "2026-12-04T00:57:43.131Z"
+        "createdAt": "2026-12-05T07:29:22.762Z"
       },
       "lastSuccessful": null
     },
@@ -244704,8 +244704,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:36.498Z",
       "latest": {
-        "id": "577ace85-09b9-4555-9256-2f30c36dc564",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "e18f8f13-057d-4c6d-86b3-904d351831fe",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "e2bcd9ac-eaa5-4919-abe7-19c890c2d785",
         "targetId": "c701fd1a-9015-4daf-9039-b987c990c619",
         "targetName": "Youth Club 체크카드",
@@ -244724,10 +244724,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1002,
+        "responseMs": 879,
         "errorMessage": null,
-        "comparedCheckId": "9f4f4043-85a0-4452-8db6-18fbb1bdaf3b",
-        "comparedAt": "2026-12-02T21:35:32.534Z",
+        "comparedCheckId": "577ace85-09b9-4555-9256-2f30c36dc564",
+        "comparedAt": "2026-12-04T00:57:41.285Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -244743,11 +244743,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:41.285Z"
+        "createdAt": "2026-12-05T07:29:20.981Z"
       },
       "lastSuccessful": {
-        "checkId": "577ace85-09b9-4555-9256-2f30c36dc564",
-        "createdAt": "2026-12-04T00:57:41.285Z",
+        "checkId": "e18f8f13-057d-4c6d-86b3-904d351831fe",
+        "createdAt": "2026-12-05T07:29:20.981Z",
         "hash": "6115741b4626e05209db894f4865ff39d3ba70137dfd708c44ad3bc1f7c2cd6f",
         "tokens": [
           {
@@ -259733,8 +259733,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:36.033Z",
       "latest": {
-        "id": "f8ff217e-c469-4938-839a-5e2488596402",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "0ba5ec31-81f2-444d-8134-067aa390e8b3",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "20e3a981-c6a0-4673-9a6f-5e0241999772",
         "targetId": "c701fd1a-9015-4daf-9039-b987c990c619",
         "targetName": "Youth Club 체크카드",
@@ -259753,10 +259753,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1308,
+        "responseMs": 1356,
         "errorMessage": null,
-        "comparedCheckId": "573c43bc-fe37-4a38-bec2-9fa8445eb141",
-        "comparedAt": "2026-12-02T21:35:32.678Z",
+        "comparedCheckId": "f8ff217e-c469-4938-839a-5e2488596402",
+        "comparedAt": "2026-12-04T00:57:42.124Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -259772,11 +259772,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:42.124Z"
+        "createdAt": "2026-12-05T07:29:21.660Z"
       },
       "lastSuccessful": {
-        "checkId": "f8ff217e-c469-4938-839a-5e2488596402",
-        "createdAt": "2026-12-04T00:57:42.124Z",
+        "checkId": "0ba5ec31-81f2-444d-8134-067aa390e8b3",
+        "createdAt": "2026-12-05T07:29:21.660Z",
         "hash": "95ec76425b49a2f8207066b8f390f48a8141d421a305965d0c2a3683c92d3588",
         "tokens": [
           {
@@ -261472,8 +261472,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:33.959Z",
       "latest": {
-        "id": "fc29b188-6181-4b45-ba89-4cf834946554",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "8b5a2d0f-539a-43d3-8b57-b90c951989af",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "533221ef-199b-4710-b94e-bc3aab4a1c02",
         "targetId": "ccfd1770-4563-4762-823c-5f6aa40a0d3e",
         "targetName": "American Express Blue Card",
@@ -261492,10 +261492,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1687,
+        "responseMs": 861,
         "errorMessage": null,
-        "comparedCheckId": "cf88c8dc-9c87-4fb3-ace5-314f17b5ce50",
-        "comparedAt": "2026-12-02T21:35:30.450Z",
+        "comparedCheckId": "fc29b188-6181-4b45-ba89-4cf834946554",
+        "comparedAt": "2026-12-04T00:57:39.542Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -261511,11 +261511,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:39.542Z"
+        "createdAt": "2026-12-05T07:29:19.007Z"
       },
       "lastSuccessful": {
-        "checkId": "fc29b188-6181-4b45-ba89-4cf834946554",
-        "createdAt": "2026-12-04T00:57:39.542Z",
+        "checkId": "8b5a2d0f-539a-43d3-8b57-b90c951989af",
+        "createdAt": "2026-12-05T07:29:19.007Z",
         "hash": "b427952612b4c562866057402d8ca70564bb89c668cee1f0ea8fee5401d5dee3",
         "tokens": [
           {
@@ -275736,8 +275736,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:34.192Z",
       "latest": {
-        "id": "14e8782c-8ff3-488e-81c7-06f50fa44317",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "3edf032b-f661-4610-bc31-e94614927970",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "8ea95969-0296-474c-b812-028030be9348",
         "targetId": "ccfd1770-4563-4762-823c-5f6aa40a0d3e",
         "targetName": "American Express Blue Card",
@@ -275756,10 +275756,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1850,
+        "responseMs": 1134,
         "errorMessage": null,
-        "comparedCheckId": "05d8ed6f-6419-4dcc-aa62-839a934e6da2",
-        "comparedAt": "2026-12-02T21:35:30.842Z",
+        "comparedCheckId": "14e8782c-8ff3-488e-81c7-06f50fa44317",
+        "comparedAt": "2026-12-04T00:57:39.949Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -275775,11 +275775,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:39.949Z"
+        "createdAt": "2026-12-05T07:29:19.667Z"
       },
       "lastSuccessful": {
-        "checkId": "14e8782c-8ff3-488e-81c7-06f50fa44317",
-        "createdAt": "2026-12-04T00:57:39.949Z",
+        "checkId": "3edf032b-f661-4610-bc31-e94614927970",
+        "createdAt": "2026-12-05T07:29:19.667Z",
         "hash": "996d99310861c2a38c36a2f4edaafb5a5704b94d94fff929e20f6e2537e7d955",
         "tokens": [
           {
@@ -277590,8 +277590,8 @@
       "liveCompletedAt": "2026-09-14T07:48:27.619Z",
       "lastChangedAt": "2026-12-01T15:53:27.479Z",
       "latest": {
-        "id": "54777786-2bc1-43b2-8ffb-4df4aea637bb",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "566e20f6-a8a4-413f-ba9f-ef64f57724c9",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "1a97e3c9-610d-4931-b785-e625c6caf524",
         "targetId": "cd5e3359-d077-44de-b423-490719f8a4c1",
         "targetName": "ALL 카드",
@@ -277610,10 +277610,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">ALL 카드, 이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 2078,
+        "responseMs": 1672,
         "errorMessage": null,
-        "comparedCheckId": "1ec598b7-459b-4e6e-ae13-c3b1892f04cd",
-        "comparedAt": "2026-12-02T21:35:24.458Z",
+        "comparedCheckId": "54777786-2bc1-43b2-8ffb-4df4aea637bb",
+        "comparedAt": "2026-12-04T00:57:32.242Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -277629,11 +277629,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:32.242Z"
+        "createdAt": "2026-12-05T07:29:13.221Z"
       },
       "lastSuccessful": {
-        "checkId": "54777786-2bc1-43b2-8ffb-4df4aea637bb",
-        "createdAt": "2026-12-04T00:57:32.242Z",
+        "checkId": "566e20f6-a8a4-413f-ba9f-ef64f57724c9",
+        "createdAt": "2026-12-05T07:29:13.221Z",
         "hash": "e7200909f75a2e37f9475685365b6805d007e400f5e14de8b1a1754aa853a673",
         "tokens": [
           {
@@ -291179,8 +291179,8 @@
       "liveCompletedAt": "2026-09-14T07:48:27.840Z",
       "lastChangedAt": "2026-12-01T15:53:27.715Z",
       "latest": {
-        "id": "e8d0f2d9-2c86-4cc3-8de8-e26e9ed51c9b",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "12acb7a1-0010-47e2-b528-711c0242e67f",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "cf2d0df6-8b68-49e1-8346-7762096c49ee",
         "targetId": "cd5e3359-d077-44de-b423-490719f8a4c1",
         "targetName": "ALL 카드",
@@ -291199,10 +291199,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">ALL 카드, <br>이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 2379,
+        "responseMs": 1493,
         "errorMessage": null,
-        "comparedCheckId": "0600da06-2281-44f6-82c8-c61a090293b4",
-        "comparedAt": "2026-12-02T21:35:24.868Z",
+        "comparedCheckId": "e8d0f2d9-2c86-4cc3-8de8-e26e9ed51c9b",
+        "comparedAt": "2026-12-04T00:57:32.455Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -291218,11 +291218,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:32.455Z"
+        "createdAt": "2026-12-05T07:29:12.988Z"
       },
       "lastSuccessful": {
-        "checkId": "e8d0f2d9-2c86-4cc3-8de8-e26e9ed51c9b",
-        "createdAt": "2026-12-04T00:57:32.455Z",
+        "checkId": "12acb7a1-0010-47e2-b528-711c0242e67f",
+        "createdAt": "2026-12-05T07:29:12.988Z",
         "hash": "566deee327fa63e4785f270aea61eda41c8b8576aed45919bc9b215a7158ce74",
         "tokens": [
           {
@@ -293518,8 +293518,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:31.954Z",
       "latest": {
-        "id": "d3540b65-102c-411d-bc6a-8ebac9e7657f",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "c443f8cb-e876-473d-879f-747c6c05ec4e",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "613d02c9-fc0b-4d8d-9a08-517e588ed948",
         "targetId": "d8815c97-3344-4821-8372-32ff769c023b",
         "targetName": "NEED Pay 카드",
@@ -293538,10 +293538,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 609,
+        "responseMs": 455,
         "errorMessage": null,
-        "comparedCheckId": "5022cfdb-7c23-42a8-97b1-3f9d9052ea71",
-        "comparedAt": "2026-12-02T21:35:27.343Z",
+        "comparedCheckId": "d3540b65-102c-411d-bc6a-8ebac9e7657f",
+        "comparedAt": "2026-12-04T00:57:35.773Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -293557,11 +293557,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:35.773Z"
+        "createdAt": "2026-12-05T07:29:16.126Z"
       },
       "lastSuccessful": {
-        "checkId": "d3540b65-102c-411d-bc6a-8ebac9e7657f",
-        "createdAt": "2026-12-04T00:57:35.773Z",
+        "checkId": "c443f8cb-e876-473d-879f-747c6c05ec4e",
+        "createdAt": "2026-12-05T07:29:16.126Z",
         "hash": "583577fc9964c5dd4a4628e00d4e9fc463f95090d1bae81ec50870d53977f155",
         "tokens": [
           {
@@ -307957,8 +307957,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:31.691Z",
       "latest": {
-        "id": "857b9ffd-1106-4bdf-8bf3-773b7abadb96",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "8669e025-5b36-4cc6-b846-212a3765d262",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "d137fd1e-c1dd-4841-8f54-32513292cd5a",
         "targetId": "d8815c97-3344-4821-8372-32ff769c023b",
         "targetName": "NEED Pay 카드",
@@ -307977,10 +307977,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1777,
+        "responseMs": 972,
         "errorMessage": null,
-        "comparedCheckId": "e6e5aba6-73aa-48de-be66-90e6deb18e9e",
-        "comparedAt": "2026-12-02T21:35:28.563Z",
+        "comparedCheckId": "857b9ffd-1106-4bdf-8bf3-773b7abadb96",
+        "comparedAt": "2026-12-04T00:57:37.114Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -307996,11 +307996,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:37.114Z"
+        "createdAt": "2026-12-05T07:29:16.922Z"
       },
       "lastSuccessful": {
-        "checkId": "857b9ffd-1106-4bdf-8bf3-773b7abadb96",
-        "createdAt": "2026-12-04T00:57:37.114Z",
+        "checkId": "8669e025-5b36-4cc6-b846-212a3765d262",
+        "createdAt": "2026-12-05T07:29:16.922Z",
         "hash": "e91c4af2a131ee23c5c7b776480492e2ee0254a6d9501a3f2a2a8247ab69f496",
         "tokens": [
           {
@@ -309911,8 +309911,8 @@
       "liveCompletedAt": "2026-11-12T07:00:37.742Z",
       "lastChangedAt": "2026-12-01T15:53:28.883Z",
       "latest": {
-        "id": "0c26ee1c-1388-4453-8607-c32d58bec64e",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "34608e60-3c45-4df9-aed7-992af58897f3",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "6a0d6408-1c23-4f3b-9f75-2d84729915fa",
         "targetId": "efb1d0e6-0aeb-4093-84a7-6aed0179f41e",
         "targetName": "YOU Wish 카드",
@@ -309931,10 +309931,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\">",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">YOU Wish 카드, 이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 520,
+        "responseMs": 861,
         "errorMessage": null,
-        "comparedCheckId": "76f794b9-5b2e-4032-a419-719bc1b8c9ef",
-        "comparedAt": "2026-12-02T21:35:26.590Z",
+        "comparedCheckId": "0c26ee1c-1388-4453-8607-c32d58bec64e",
+        "comparedAt": "2026-12-04T00:57:33.682Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -309950,11 +309950,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:33.682Z"
+        "createdAt": "2026-12-05T07:29:14.908Z"
       },
       "lastSuccessful": {
-        "checkId": "0c26ee1c-1388-4453-8607-c32d58bec64e",
-        "createdAt": "2026-12-04T00:57:33.682Z",
+        "checkId": "34608e60-3c45-4df9-aed7-992af58897f3",
+        "createdAt": "2026-12-05T07:29:14.908Z",
         "hash": "3e0c2664f16006dbdedbed3a62669e713c312fa8408672ef22c357ac63a5a654",
         "tokens": [
           {
@@ -323890,8 +323890,8 @@
       "liveCompletedAt": "2026-11-12T07:00:38.629Z",
       "lastChangedAt": "2026-12-01T15:53:29.318Z",
       "latest": {
-        "id": "8b0c9a07-b866-4156-8d7b-4bc22ede88b7",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "93def8d8-044e-44e2-a2bf-26507e27b2e9",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "c159409a-cc42-4ae1-b6a3-9a5fc6e4b6c0",
         "targetId": "efb1d0e6-0aeb-4093-84a7-6aed0179f41e",
         "targetName": "YOU Wish 카드",
@@ -323910,10 +323910,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\">",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">YOU Wish 카드, 이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 547,
+        "responseMs": 500,
         "errorMessage": null,
-        "comparedCheckId": "9f5f388e-8f59-4bd6-9f88-99be5aef80b3",
-        "comparedAt": "2026-12-02T21:35:25.569Z",
+        "comparedCheckId": "8b0c9a07-b866-4156-8d7b-4bc22ede88b7",
+        "comparedAt": "2026-12-04T00:57:34.098Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -323929,11 +323929,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:34.098Z"
+        "createdAt": "2026-12-05T07:29:14.612Z"
       },
       "lastSuccessful": {
-        "checkId": "8b0c9a07-b866-4156-8d7b-4bc22ede88b7",
-        "createdAt": "2026-12-04T00:57:34.098Z",
+        "checkId": "93def8d8-044e-44e2-a2bf-26507e27b2e9",
+        "createdAt": "2026-12-05T07:29:14.612Z",
         "hash": "675ab333d6b0622cbc66b10748b0c19190e52b6d0e12df7d0e3cd7879e8b4089",
         "tokens": [
           {
@@ -326634,8 +326634,8 @@
       "liveCompletedAt": "2026-11-19T07:13:20.994Z",
       "lastChangedAt": "2026-12-01T15:53:29.024Z",
       "latest": {
-        "id": "92987194-0b63-48a8-9096-218c844ae7a3",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "3ccfd782-ae2f-499f-871e-c0c824ca3f05",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "14bafd44-2782-4968-911b-291d2acd502e",
         "targetId": "f76ab7ec-2473-4bff-8a31-d6d4e7dbe21d",
         "targetName": "YOU With 카드",
@@ -326654,10 +326654,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">YOU With 카드, 이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 1518,
+        "responseMs": 1438,
         "errorMessage": null,
-        "comparedCheckId": "0248ef51-4be8-41ec-b287-b75ca7013eb3",
-        "comparedAt": "2026-12-02T21:35:26.198Z",
+        "comparedCheckId": "92987194-0b63-48a8-9096-218c844ae7a3",
+        "comparedAt": "2026-12-04T00:57:33.970Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -326673,11 +326673,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:33.970Z"
+        "createdAt": "2026-12-05T07:29:14.738Z"
       },
       "lastSuccessful": {
-        "checkId": "92987194-0b63-48a8-9096-218c844ae7a3",
-        "createdAt": "2026-12-04T00:57:33.970Z",
+        "checkId": "3ccfd782-ae2f-499f-871e-c0c824ca3f05",
+        "createdAt": "2026-12-05T07:29:14.738Z",
         "hash": "f964f809d21cd33575f6425fa2c1f0cde015a7bf90263514b3ff4043d8fc8f5c",
         "tokens": [
           {
@@ -340828,8 +340828,8 @@
       "liveCompletedAt": "2026-11-19T07:13:22.191Z",
       "lastChangedAt": "2026-12-01T15:53:28.286Z",
       "latest": {
-        "id": "e1f50ee5-d646-4774-8a37-6b99d9e3edcc",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "fa9186db-5bad-41eb-9415-02f4f4207da6",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "446222ae-cda3-454a-9e38-96d18f5cf725",
         "targetId": "f76ab7ec-2473-4bff-8a31-d6d4e7dbe21d",
         "targetName": "YOU With 카드",
@@ -340848,10 +340848,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">YOU With 카드, <br>이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 1415,
+        "responseMs": 872,
         "errorMessage": null,
-        "comparedCheckId": "c1990dcb-51b2-427e-b8c3-260efdf69b89",
-        "comparedAt": "2026-12-02T21:35:25.771Z",
+        "comparedCheckId": "e1f50ee5-d646-4774-8a37-6b99d9e3edcc",
+        "comparedAt": "2026-12-04T00:57:33.891Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -340867,11 +340867,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:33.891Z"
+        "createdAt": "2026-12-05T07:29:14.133Z"
       },
       "lastSuccessful": {
-        "checkId": "e1f50ee5-d646-4774-8a37-6b99d9e3edcc",
-        "createdAt": "2026-12-04T00:57:33.891Z",
+        "checkId": "fa9186db-5bad-41eb-9415-02f4f4207da6",
+        "createdAt": "2026-12-05T07:29:14.133Z",
         "hash": "3d4bec50f9d7dd5d2d0914fd1ac178ddd3b96287f24f1757230f98f7d16b5804",
         "tokens": [
           {
@@ -343757,8 +343757,8 @@
       "liveCompletedAt": "2026-11-12T07:00:42.260Z",
       "lastChangedAt": "2026-12-01T15:53:34.127Z",
       "latest": {
-        "id": "200f9c0c-227e-4ba9-9d7d-ec682a392e8b",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "94073f0a-aae8-455f-b08b-11aff9a79084",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "01b3f6d5-d2f3-46f9-b9dd-9fb1e43d30a4",
         "targetId": "ffce3167-72d1-488c-ab2e-f65d740df310",
         "targetName": "스카이패스 티타늄카드",
@@ -343777,10 +343777,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">스카이패스 티타늄카드, 이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 1299,
+        "responseMs": 1550,
         "errorMessage": null,
-        "comparedCheckId": "6da2e4b4-627c-42c7-af5e-e86312c0f0f7",
-        "comparedAt": "2026-12-02T21:35:30.078Z",
+        "comparedCheckId": "200f9c0c-227e-4ba9-9d7d-ec682a392e8b",
+        "comparedAt": "2026-12-04T00:57:38.798Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -343796,11 +343796,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:38.798Z"
+        "createdAt": "2026-12-05T07:29:19.068Z"
       },
       "lastSuccessful": {
-        "checkId": "200f9c0c-227e-4ba9-9d7d-ec682a392e8b",
-        "createdAt": "2026-12-04T00:57:38.798Z",
+        "checkId": "94073f0a-aae8-455f-b08b-11aff9a79084",
+        "createdAt": "2026-12-05T07:29:19.068Z",
         "hash": "88241bd7392414105583c6565f43bc0c3772a1df3b719d23b4e0e049dc8acf6e",
         "tokens": [
           {
@@ -357416,8 +357416,8 @@
       "liveCompletedAt": "2026-11-12T07:00:43.229Z",
       "lastChangedAt": "2026-12-01T15:53:33.359Z",
       "latest": {
-        "id": "172d4ce7-f86e-4302-9016-1b691f45bab2",
-        "runId": "a5212584-c7de-4061-91bd-bd3ce2e8961b",
+        "id": "401ca890-cc84-4330-83e3-cc6b44bbf537",
+        "runId": "4e17f790-0a20-4df6-a40d-921edd6de06e",
         "endpointId": "57a99be1-efa7-46ec-85b1-ffa0cbcbfc2a",
         "targetId": "ffce3167-72d1-488c-ab2e-f65d740df310",
         "targetName": "스카이패스 티타늄카드",
@@ -357436,10 +357436,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">스카이패스 티타늄카드, 이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 1060,
+        "responseMs": 728,
         "errorMessage": null,
-        "comparedCheckId": "2d8ee687-047d-4911-a7be-104f505d806e",
-        "comparedAt": "2026-12-02T21:35:30.634Z",
+        "comparedCheckId": "172d4ce7-f86e-4302-9016-1b691f45bab2",
+        "comparedAt": "2026-12-04T00:57:38.646Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -357455,11 +357455,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-04T00:57:38.646Z"
+        "createdAt": "2026-12-05T07:29:18.782Z"
       },
       "lastSuccessful": {
-        "checkId": "172d4ce7-f86e-4302-9016-1b691f45bab2",
-        "createdAt": "2026-12-04T00:57:38.646Z",
+        "checkId": "401ca890-cc84-4330-83e3-cc6b44bbf537",
+        "createdAt": "2026-12-05T07:29:18.782Z",
         "hash": "147e6f7678b990b967adb0902cfc7b662b0ffeb2ef421fbce22f70c954e5aabd",
         "tokens": [
           {
