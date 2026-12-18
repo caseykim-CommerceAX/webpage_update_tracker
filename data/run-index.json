@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T05:40:17.118Z",
+  "updatedAt": "2026-12-18T05:05:14.630Z",
   "runs": [
+    {
+      "id": "02a52921-fd6d-4d25-b01f-6792acf8f940",
+      "source": "SCHEDULE",
+      "status": "COMPLETED",
+      "targetIdsJson": null,
+      "totalCount": 50,
+      "processedCount": 50,
+      "changedCount": 1,
+      "failureCount": 0,
+      "pendingCount": 7,
+      "errorMessage": null,
+      "createdAt": "2026-12-18T05:05:00.010Z",
+      "startedAt": "2026-12-18T05:05:00.015Z",
+      "completedAt": "2026-12-18T05:05:14.630Z"
+    },
     {
       "id": "b03da0cc-4930-44ae-8cbf-1c8b091f424f",
       "source": "SCHEDULE",
