@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T05:18:51.643Z",
+  "updatedAt": "2026-12-22T06:34:08.345Z",
   "endpoints": {
     "c926ec76-812d-4877-b8cd-10f16272aeba": {
       "launchedAt": null,
       "liveCompletedAt": null,
-      "lastChangedAt": "2026-12-08T10:49:04.112Z",
+      "lastChangedAt": "2026-12-22T06:34:07.731Z",
       "latest": {
-        "id": "2da46936-d2f9-4311-99fa-8908218351e2",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "3818774c-c1d3-4850-a94b-4562ae872264",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "c926ec76-812d-4877-b8cd-10f16272aeba",
         "targetId": "014f6ae8-f8af-4234-9976-8e1b4ecbb511",
         "targetName": "국민행복카드",
@@ -26,16 +26,16 @@
         "bodyLiveMarkerFound": false,
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
-        "changeStatus": "UNCHANGED",
-        "responseMs": 1108,
+        "changeStatus": "CHANGED",
+        "responseMs": 1058,
         "errorMessage": null,
-        "comparedCheckId": "05d62a22-d7b1-47b7-ba0a-d6b1affbf8b1",
-        "comparedAt": "2026-12-20T04:46:43.807Z",
+        "comparedCheckId": "2da46936-d2f9-4311-99fa-8908218351e2",
+        "comparedAt": "2026-12-21T05:18:51.364Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
-        "bodyRemovedCount": 0,
-        "diffJson": null,
+        "bodyRemovedCount": 5,
+        "diffJson": "{\"added\":[],\"removed\":[{\"kind\":\"text\",\"key\":\"li\",\"value\":\"대중교통 환급 지원\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"대중교통 환급 지원\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"}]}",
         "ruleResults": [
           {
             "ruleType": "HTTP_STATUS",
@@ -46,12 +46,12 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:51.364Z"
+        "createdAt": "2026-12-22T06:34:07.731Z"
       },
       "lastSuccessful": {
-        "checkId": "2da46936-d2f9-4311-99fa-8908218351e2",
-        "createdAt": "2026-12-21T05:18:51.364Z",
-        "hash": "42b19d619e00ad9de232c1c6e1b95a7c8d73b911cbf3dcd8e0df8ed3d64bd929",
+        "checkId": "3818774c-c1d3-4850-a94b-4562ae872264",
+        "createdAt": "2026-12-22T06:34:07.731Z",
+        "hash": "cc66652a0be40c4dcbada7e0c562e0e84cbf29b58fa832a2eda8c6cb1166a5dc",
         "tokens": [
           {
             "kind": "title",
@@ -1417,11 +1417,6 @@
             "kind": "text",
             "key": "li",
             "value": "고유가 피해지원금"
-          },
-          {
-            "kind": "text",
-            "key": "li",
-            "value": "대중교통 환급 지원"
           },
           {
             "kind": "text",
@@ -3457,11 +3452,6 @@
             "kind": "text",
             "key": "li",
             "value": "고유가 피해지원금"
-          },
-          {
-            "kind": "text",
-            "key": "li",
-            "value": "대중교통 환급 지원"
           },
           {
             "kind": "text",
@@ -9325,16 +9315,6 @@
           },
           {
             "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
-          },
-          {
-            "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
-          },
-          {
-            "kind": "link",
             "key": "소상공인 경영안정 바우처",
             "value": "https://card.kbcard.com/BON/DVIEW/HBGV0801"
           },
@@ -11777,11 +11757,6 @@
             "kind": "link",
             "key": "고유가 피해지원금",
             "value": "https://card.kbcard.com/BON/DVIEW/HBGV1103"
-          },
-          {
-            "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
           },
           {
             "kind": "link",
@@ -14346,8 +14321,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:37.582Z",
       "latest": {
-        "id": "ad5322d0-c4c5-48b8-bfeb-9d7eb11abf21",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "26670534-6a84-43bc-889e-a9b97ea87ba1",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "7b6cf907-d2fc-4161-a9c1-7327da1b8c12",
         "targetId": "014f6ae8-f8af-4234-9976-8e1b4ecbb511",
         "targetName": "국민행복카드",
@@ -14366,10 +14341,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 941,
+        "responseMs": 1520,
         "errorMessage": null,
-        "comparedCheckId": "3e37c26d-c228-42f4-806d-9167904a819a",
-        "comparedAt": "2026-12-20T04:46:44.281Z",
+        "comparedCheckId": "ad5322d0-c4c5-48b8-bfeb-9d7eb11abf21",
+        "comparedAt": "2026-12-21T05:18:51.386Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -14385,11 +14360,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:51.386Z"
+        "createdAt": "2026-12-22T06:34:08.345Z"
       },
       "lastSuccessful": {
-        "checkId": "ad5322d0-c4c5-48b8-bfeb-9d7eb11abf21",
-        "createdAt": "2026-12-21T05:18:51.386Z",
+        "checkId": "26670534-6a84-43bc-889e-a9b97ea87ba1",
+        "createdAt": "2026-12-22T06:34:08.345Z",
         "hash": "18ebf7c1dcc9f4fec638fd7a05f48cc9e29e8989dc3c09267140a94a232a1957",
         "tokens": [
           {
@@ -16083,10 +16058,10 @@
     "01ed00fd-e36a-480d-ab73-d80aaab6cb65": {
       "launchedAt": null,
       "liveCompletedAt": "2026-11-12T07:00:46.077Z",
-      "lastChangedAt": "2026-12-08T10:49:03.435Z",
+      "lastChangedAt": "2026-12-22T06:34:06.802Z",
       "latest": {
-        "id": "1439c9fe-b15b-4db1-a7ca-63967cb5ad14",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "02ce69dc-f944-4ff0-918a-04ef92cc39e7",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "01ed00fd-e36a-480d-ab73-d80aaab6cb65",
         "targetId": "03bb23e7-bb86-4574-8e13-1b46baece17c",
         "targetName": "트래블러스 체크카드",
@@ -16104,16 +16079,16 @@
         "bodyLiveMarkerFound": true,
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">트래블러스 체크카드, 이런 분께 추천드려요</h2>",
-        "changeStatus": "UNCHANGED",
-        "responseMs": 505,
+        "changeStatus": "CHANGED",
+        "responseMs": 1072,
         "errorMessage": null,
-        "comparedCheckId": "5c105d7b-45d5-42b2-a175-4be6467c0496",
-        "comparedAt": "2026-12-20T04:46:44.858Z",
+        "comparedCheckId": "1439c9fe-b15b-4db1-a7ca-63967cb5ad14",
+        "comparedAt": "2026-12-21T05:18:50.424Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
-        "bodyRemovedCount": 0,
-        "diffJson": null,
+        "bodyRemovedCount": 5,
+        "diffJson": "{\"added\":[],\"removed\":[{\"kind\":\"text\",\"key\":\"li\",\"value\":\"대중교통 환급 지원\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"대중교통 환급 지원\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"}]}",
         "ruleResults": [
           {
             "ruleType": "HTTP_STATUS",
@@ -16124,12 +16099,12 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:50.424Z"
+        "createdAt": "2026-12-22T06:34:06.802Z"
       },
       "lastSuccessful": {
-        "checkId": "1439c9fe-b15b-4db1-a7ca-63967cb5ad14",
-        "createdAt": "2026-12-21T05:18:50.424Z",
-        "hash": "05c895658b323ec4e9d743cadee0da28b4d3c485173ae5b1c01722f971df8f44",
+        "checkId": "02ce69dc-f944-4ff0-918a-04ef92cc39e7",
+        "createdAt": "2026-12-22T06:34:06.802Z",
+        "hash": "9d701743e855d239d2b52dfaa6be6480a470ac9fcc932b85e8c0d62091755ff5",
         "tokens": [
           {
             "kind": "title",
@@ -17530,11 +17505,6 @@
             "kind": "text",
             "key": "li",
             "value": "고유가 피해지원금"
-          },
-          {
-            "kind": "text",
-            "key": "li",
-            "value": "대중교통 환급 지원"
           },
           {
             "kind": "text",
@@ -19570,11 +19540,6 @@
             "kind": "text",
             "key": "li",
             "value": "고유가 피해지원금"
-          },
-          {
-            "kind": "text",
-            "key": "li",
-            "value": "대중교통 환급 지원"
           },
           {
             "kind": "text",
@@ -25918,16 +25883,6 @@
           },
           {
             "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
-          },
-          {
-            "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
-          },
-          {
-            "kind": "link",
             "key": "소상공인 경영안정 바우처",
             "value": "https://card.kbcard.com/BON/DVIEW/HBGV0801"
           },
@@ -28370,11 +28325,6 @@
             "kind": "link",
             "key": "고유가 피해지원금",
             "value": "https://card.kbcard.com/BON/DVIEW/HBGV1103"
-          },
-          {
-            "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
           },
           {
             "kind": "link",
@@ -30972,10 +30922,10 @@
     "db9539a0-6221-4363-9eb5-708ca00e4f35": {
       "launchedAt": null,
       "liveCompletedAt": "2026-11-12T07:00:46.777Z",
-      "lastChangedAt": "2026-12-01T15:53:37.877Z",
+      "lastChangedAt": "2026-12-22T06:34:06.842Z",
       "latest": {
-        "id": "d602d285-ad26-4633-831a-8a6ab09c4b60",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "ee3fb2db-cf80-4542-82ad-f14209318f68",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "db9539a0-6221-4363-9eb5-708ca00e4f35",
         "targetId": "03bb23e7-bb86-4574-8e13-1b46baece17c",
         "targetName": "트래블러스 체크카드",
@@ -30993,16 +30943,16 @@
         "bodyLiveMarkerFound": true,
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">트래블러스 체크카드, 이런 분께 추천드려요</h2>",
-        "changeStatus": "UNCHANGED",
-        "responseMs": 531,
+        "changeStatus": "CHANGED",
+        "responseMs": 748,
         "errorMessage": null,
-        "comparedCheckId": "1fdf8109-c409-4881-b8e1-5f24afc8073f",
-        "comparedAt": "2026-12-20T04:46:44.911Z",
-        "headAddedCount": 0,
-        "headRemovedCount": 0,
+        "comparedCheckId": "d602d285-ad26-4633-831a-8a6ab09c4b60",
+        "comparedAt": "2026-12-21T05:18:50.543Z",
+        "headAddedCount": 1,
+        "headRemovedCount": 1,
         "bodyAddedCount": 0,
         "bodyRemovedCount": 0,
-        "diffJson": null,
+        "diffJson": "{\"added\":[{\"kind\":\"meta\",\"key\":\"og:url\",\"value\":\"https://m.kbcard.com/cards/check-cards/kb-travelers-check-card\"}],\"removed\":[{\"kind\":\"meta\",\"key\":\"og:url\",\"value\":\"https://card.kbcard.com/cards/products/check-cards/kb-travelers-check-card\"}]}",
         "ruleResults": [
           {
             "ruleType": "HTTP_STATUS",
@@ -31013,12 +30963,12 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:50.543Z"
+        "createdAt": "2026-12-22T06:34:06.842Z"
       },
       "lastSuccessful": {
-        "checkId": "d602d285-ad26-4633-831a-8a6ab09c4b60",
-        "createdAt": "2026-12-21T05:18:50.543Z",
-        "hash": "941fb69694b01cbb97e45a2adb9a948986f20f75dc7be9a990d9a31caa2bf6d0",
+        "checkId": "ee3fb2db-cf80-4542-82ad-f14209318f68",
+        "createdAt": "2026-12-22T06:34:06.842Z",
+        "hash": "cc045bab4010ea41ac0755890a31b2f2634b1427666a1f3935d96d8c72075a6b",
         "tokens": [
           {
             "kind": "title",
@@ -31083,7 +31033,7 @@
           {
             "kind": "meta",
             "key": "og:url",
-            "value": "https://card.kbcard.com/cards/products/check-cards/kb-travelers-check-card"
+            "value": "https://m.kbcard.com/cards/check-cards/kb-travelers-check-card"
           },
           {
             "kind": "meta",
@@ -34546,10 +34496,10 @@
     "8fbc38b1-9e91-48b5-b48c-6a8b52dea42c": {
       "launchedAt": null,
       "liveCompletedAt": null,
-      "lastChangedAt": "2026-12-08T10:48:59.116Z",
+      "lastChangedAt": "2026-12-22T06:34:03.246Z",
       "latest": {
-        "id": "99043dba-7443-4d83-915a-02d614d5a859",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "158f9257-6a1a-4a87-af7d-7f6f316e59a4",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "8fbc38b1-9e91-48b5-b48c-6a8b52dea42c",
         "targetId": "11160efa-eca7-4b83-a8db-13cea9e8e74e",
         "targetName": "HERITAGE Classic(할인형)",
@@ -34567,16 +34517,16 @@
         "bodyLiveMarkerFound": false,
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
-        "changeStatus": "UNCHANGED",
-        "responseMs": 849,
+        "changeStatus": "CHANGED",
+        "responseMs": 573,
         "errorMessage": null,
-        "comparedCheckId": "c7ad0cff-2dec-40f5-bd61-d012c22396b5",
-        "comparedAt": "2026-12-20T04:46:41.572Z",
+        "comparedCheckId": "99043dba-7443-4d83-915a-02d614d5a859",
+        "comparedAt": "2026-12-21T05:18:48.424Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
-        "bodyRemovedCount": 0,
-        "diffJson": null,
+        "bodyRemovedCount": 5,
+        "diffJson": "{\"added\":[],\"removed\":[{\"kind\":\"text\",\"key\":\"li\",\"value\":\"대중교통 환급 지원\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"대중교통 환급 지원\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"}]}",
         "ruleResults": [
           {
             "ruleType": "HTTP_STATUS",
@@ -34587,12 +34537,12 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:48.424Z"
+        "createdAt": "2026-12-22T06:34:03.246Z"
       },
       "lastSuccessful": {
-        "checkId": "99043dba-7443-4d83-915a-02d614d5a859",
-        "createdAt": "2026-12-21T05:18:48.424Z",
-        "hash": "bcd54452ca741cfab41fb1076169ef5ab50f53cf92bf0b1183877784fd819d73",
+        "checkId": "158f9257-6a1a-4a87-af7d-7f6f316e59a4",
+        "createdAt": "2026-12-22T06:34:03.246Z",
+        "hash": "e781b48e87e2c3743fb319b4d4f8954ddc15dec03b4166ec9c1e111cb763365f",
         "tokens": [
           {
             "kind": "title",
@@ -35958,11 +35908,6 @@
             "kind": "text",
             "key": "li",
             "value": "고유가 피해지원금"
-          },
-          {
-            "kind": "text",
-            "key": "li",
-            "value": "대중교통 환급 지원"
           },
           {
             "kind": "text",
@@ -37998,11 +37943,6 @@
             "kind": "text",
             "key": "li",
             "value": "고유가 피해지원금"
-          },
-          {
-            "kind": "text",
-            "key": "li",
-            "value": "대중교통 환급 지원"
           },
           {
             "kind": "text",
@@ -44216,16 +44156,6 @@
           },
           {
             "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
-          },
-          {
-            "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
-          },
-          {
-            "kind": "link",
             "key": "소상공인 경영안정 바우처",
             "value": "https://card.kbcard.com/BON/DVIEW/HBGV0801"
           },
@@ -46668,11 +46598,6 @@
             "kind": "link",
             "key": "고유가 피해지원금",
             "value": "https://card.kbcard.com/BON/DVIEW/HBGV1103"
-          },
-          {
-            "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
           },
           {
             "kind": "link",
@@ -49347,8 +49272,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:35.093Z",
       "latest": {
-        "id": "3dd965de-774d-4b83-b267-9d5768c5dc5c",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "0bd35e2e-0ccc-4a55-9bcd-547d9a340284",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "3a605dd0-af28-4d8f-a524-841baf470b44",
         "targetId": "11160efa-eca7-4b83-a8db-13cea9e8e74e",
         "targetName": "HERITAGE Classic(할인형)",
@@ -49367,10 +49292,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1041,
+        "responseMs": 1994,
         "errorMessage": null,
-        "comparedCheckId": "d013e6be-6469-45bf-b898-9cfc4c1164ab",
-        "comparedAt": "2026-12-20T04:46:42.516Z",
+        "comparedCheckId": "3dd965de-774d-4b83-b267-9d5768c5dc5c",
+        "comparedAt": "2026-12-21T05:18:48.868Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -49386,11 +49311,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:48.868Z"
+        "createdAt": "2026-12-22T06:34:04.949Z"
       },
       "lastSuccessful": {
-        "checkId": "3dd965de-774d-4b83-b267-9d5768c5dc5c",
-        "createdAt": "2026-12-21T05:18:48.868Z",
+        "checkId": "0bd35e2e-0ccc-4a55-9bcd-547d9a340284",
+        "createdAt": "2026-12-22T06:34:04.949Z",
         "hash": "8663e5bd79582c8f4805df0823d5d22ed45f8976a4918c833864e9555fd6aed6",
         "tokens": [
           {
@@ -51236,8 +51161,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": null,
       "latest": {
-        "id": "0bba7ba2-ba33-4a01-a13c-825f43463043",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "06290f49-b0c8-4a5a-a44d-2585467f5d19",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "eb3ccb9d-1f8c-4db8-9ee9-55712c3dc236",
         "targetId": "1a7f1c8f-4886-4d1c-9138-187a927b5984",
         "targetName": "BeV Ⅲ 카드",
@@ -51256,7 +51181,7 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "NOT_APPLICABLE",
-        "responseMs": 173,
+        "responseMs": 191,
         "errorMessage": null,
         "comparedCheckId": null,
         "comparedAt": null,
@@ -51275,7 +51200,7 @@
             "message": "페이지 오픈 대기 중입니다."
           }
         ],
-        "createdAt": "2026-12-21T05:18:48.704Z"
+        "createdAt": "2026-12-22T06:34:03.598Z"
       },
       "lastSuccessful": null
     },
@@ -51284,8 +51209,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-08T10:49:02.029Z",
       "latest": {
-        "id": "d79c5023-aa26-4bc6-b3ef-eecf060abb95",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "7f5ed865-d73a-4b50-875d-2e38a49a36ad",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "19d614e270d3eff5121073206cce5ab8",
         "targetId": "1a7f1c8f-4886-4d1c-9138-187a927b5984",
         "targetName": "BeV Ⅲ 카드",
@@ -51304,10 +51229,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 522,
+        "responseMs": 1869,
         "errorMessage": null,
-        "comparedCheckId": "e9ff52a1-93ae-45d2-8ec2-1675e584243a",
-        "comparedAt": "2026-12-20T04:46:42.055Z",
+        "comparedCheckId": "d79c5023-aa26-4bc6-b3ef-eecf060abb95",
+        "comparedAt": "2026-12-21T05:18:49.297Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -51323,11 +51248,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:49.297Z"
+        "createdAt": "2026-12-22T06:34:05.560Z"
       },
       "lastSuccessful": {
-        "checkId": "d79c5023-aa26-4bc6-b3ef-eecf060abb95",
-        "createdAt": "2026-12-21T05:18:49.297Z",
+        "checkId": "7f5ed865-d73a-4b50-875d-2e38a49a36ad",
+        "createdAt": "2026-12-22T06:34:05.560Z",
         "hash": "a398d43b73fd9d4ba6451c3d058a16fe4476386b1e9749f6dd907b16ce1977fc",
         "tokens": [
           {
@@ -66058,8 +65983,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": null,
       "latest": {
-        "id": "24c23e9d-8fc8-454f-8002-89afffda31f3",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "ee74929a-2aaf-417d-976e-14395425df16",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "52619742-f91b-43b9-8ef3-8cb08631642e",
         "targetId": "1a7f1c8f-4886-4d1c-9138-187a927b5984",
         "targetName": "BeV Ⅲ 카드",
@@ -66078,7 +66003,7 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "NOT_APPLICABLE",
-        "responseMs": 172,
+        "responseMs": 726,
         "errorMessage": null,
         "comparedCheckId": null,
         "comparedAt": null,
@@ -66097,7 +66022,7 @@
             "message": "페이지 오픈 대기 중입니다."
           }
         ],
-        "createdAt": "2026-12-21T05:18:48.876Z"
+        "createdAt": "2026-12-22T06:34:04.508Z"
       },
       "lastSuccessful": null
     },
@@ -66106,8 +66031,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:35.871Z",
       "latest": {
-        "id": "dca32556-f4fa-4042-8e10-7b417cc81756",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "4d6c13d6-9004-4acd-93de-26335cb0e892",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "374ae896ab07fb4b7c98af6100c41f92",
         "targetId": "1a7f1c8f-4886-4d1c-9138-187a927b5984",
         "targetName": "BeV Ⅲ 카드",
@@ -66126,10 +66051,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 609,
+        "responseMs": 616,
         "errorMessage": null,
-        "comparedCheckId": "b45fb1c5-ec92-42e5-9e40-ee64071d738d",
-        "comparedAt": "2026-12-20T04:46:42.701Z",
+        "comparedCheckId": "dca32556-f4fa-4042-8e10-7b417cc81756",
+        "comparedAt": "2026-12-21T05:18:49.498Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -66145,11 +66070,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:49.498Z"
+        "createdAt": "2026-12-22T06:34:05.068Z"
       },
       "lastSuccessful": {
-        "checkId": "dca32556-f4fa-4042-8e10-7b417cc81756",
-        "createdAt": "2026-12-21T05:18:49.498Z",
+        "checkId": "4d6c13d6-9004-4acd-93de-26335cb0e892",
+        "createdAt": "2026-12-22T06:34:05.068Z",
         "hash": "667a4a22c5bf22372302db9426ce8cddcbe41400167f502eec1ad3ee918e7a22",
         "tokens": [
           {
@@ -67843,10 +67768,10 @@
     "51572952-d474-4b43-9b5b-4e00ccf2a9ba": {
       "launchedAt": null,
       "liveCompletedAt": "2026-11-26T08:03:01.751Z",
-      "lastChangedAt": "2026-12-08T10:48:54.462Z",
+      "lastChangedAt": "2026-12-22T06:33:58.938Z",
       "latest": {
-        "id": "8f761445-6dcf-4e3c-9063-8f8e60a11ed3",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "78712943-facd-4f48-98ff-2c44ea7e5c3d",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "51572952-d474-4b43-9b5b-4e00ccf2a9ba",
         "targetId": "2fb8b880-93e1-4958-b06b-0e4c1919ec75",
         "targetName": "NEED Edu카드",
@@ -67864,16 +67789,16 @@
         "bodyLiveMarkerFound": true,
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">NEED Edu 카드, 이런 분께 추천드려요</h2>",
-        "changeStatus": "UNCHANGED",
-        "responseMs": 387,
+        "changeStatus": "CHANGED",
+        "responseMs": 1119,
         "errorMessage": null,
-        "comparedCheckId": "f1f1ab28-7bbb-4f5c-b469-6df960e360ac",
-        "comparedAt": "2026-12-20T04:46:36.219Z",
+        "comparedCheckId": "8f761445-6dcf-4e3c-9063-8f8e60a11ed3",
+        "comparedAt": "2026-12-21T05:18:43.823Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
-        "bodyRemovedCount": 0,
-        "diffJson": null,
+        "bodyRemovedCount": 5,
+        "diffJson": "{\"added\":[],\"removed\":[{\"kind\":\"text\",\"key\":\"li\",\"value\":\"대중교통 환급 지원\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"대중교통 환급 지원\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"}]}",
         "ruleResults": [
           {
             "ruleType": "HTTP_STATUS",
@@ -67884,12 +67809,12 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:43.823Z"
+        "createdAt": "2026-12-22T06:33:58.938Z"
       },
       "lastSuccessful": {
-        "checkId": "8f761445-6dcf-4e3c-9063-8f8e60a11ed3",
-        "createdAt": "2026-12-21T05:18:43.823Z",
-        "hash": "682a38554c4c54979eae9ba7b66b61b473c2bffbf6bbd58ec81b5a61bf52dccb",
+        "checkId": "78712943-facd-4f48-98ff-2c44ea7e5c3d",
+        "createdAt": "2026-12-22T06:33:58.938Z",
+        "hash": "cd7b68e56c722a7219d7481df4586eb724d0d1edd35c0050315cbd5ab60b6fbf",
         "tokens": [
           {
             "kind": "title",
@@ -69290,11 +69215,6 @@
             "kind": "text",
             "key": "li",
             "value": "고유가 피해지원금"
-          },
-          {
-            "kind": "text",
-            "key": "li",
-            "value": "대중교통 환급 지원"
           },
           {
             "kind": "text",
@@ -71330,11 +71250,6 @@
             "kind": "text",
             "key": "li",
             "value": "고유가 피해지원금"
-          },
-          {
-            "kind": "text",
-            "key": "li",
-            "value": "대중교통 환급 지원"
           },
           {
             "kind": "text",
@@ -76483,16 +76398,6 @@
           },
           {
             "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
-          },
-          {
-            "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
-          },
-          {
-            "kind": "link",
             "key": "소상공인 경영안정 바우처",
             "value": "https://card.kbcard.com/BON/DVIEW/HBGV0801"
           },
@@ -78935,11 +78840,6 @@
             "kind": "link",
             "key": "고유가 피해지원금",
             "value": "https://card.kbcard.com/BON/DVIEW/HBGV1103"
-          },
-          {
-            "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
           },
           {
             "kind": "link",
@@ -81387,10 +81287,10 @@
     "83cb96fd-4bfc-4f6a-9dfb-9833b941448e": {
       "launchedAt": null,
       "liveCompletedAt": "2026-11-26T08:03:02.108Z",
-      "lastChangedAt": "2026-12-01T15:53:31.012Z",
+      "lastChangedAt": "2026-12-22T06:33:58.971Z",
       "latest": {
-        "id": "99a872ea-62ea-4745-a275-1819520b5ad8",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "e39ced3e-394f-44e9-9057-57abfe16d93e",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "83cb96fd-4bfc-4f6a-9dfb-9833b941448e",
         "targetId": "2fb8b880-93e1-4958-b06b-0e4c1919ec75",
         "targetName": "NEED Edu카드",
@@ -81408,16 +81308,16 @@
         "bodyLiveMarkerFound": true,
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">NEED Edu 카드, <br>이런 분께 추천드려요</h2>",
-        "changeStatus": "UNCHANGED",
-        "responseMs": 1004,
+        "changeStatus": "CHANGED",
+        "responseMs": 1027,
         "errorMessage": null,
-        "comparedCheckId": "9e3d5030-31a8-40d4-b38d-f32ec49a2959",
-        "comparedAt": "2026-12-20T04:46:36.392Z",
-        "headAddedCount": 0,
-        "headRemovedCount": 0,
+        "comparedCheckId": "99a872ea-62ea-4745-a275-1819520b5ad8",
+        "comparedAt": "2026-12-21T05:18:44.591Z",
+        "headAddedCount": 1,
+        "headRemovedCount": 1,
         "bodyAddedCount": 0,
         "bodyRemovedCount": 0,
-        "diffJson": null,
+        "diffJson": "{\"added\":[{\"kind\":\"meta\",\"key\":\"og:url\",\"value\":\"https://m.kbcard.com/cards/credit-cards/kb-need-edu-card\"}],\"removed\":[{\"kind\":\"meta\",\"key\":\"og:url\",\"value\":\"https://card.kbcard.com/cards/products/credit-cards/kb-need-edu-card\"}]}",
         "ruleResults": [
           {
             "ruleType": "HTTP_STATUS",
@@ -81428,12 +81328,12 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:44.591Z"
+        "createdAt": "2026-12-22T06:33:58.971Z"
       },
       "lastSuccessful": {
-        "checkId": "99a872ea-62ea-4745-a275-1819520b5ad8",
-        "createdAt": "2026-12-21T05:18:44.591Z",
-        "hash": "b2d7ce93276327f43db4cc7caf5c9ad4ff43e838e28c4daec613b95020e33dbd",
+        "checkId": "e39ced3e-394f-44e9-9057-57abfe16d93e",
+        "createdAt": "2026-12-22T06:33:58.971Z",
+        "hash": "fe45bd5b363880e7187433919c0bc7ae4f1d5ddcb4ebb9342396ca1c74ee1649",
         "tokens": [
           {
             "kind": "title",
@@ -81498,7 +81398,7 @@
           {
             "kind": "meta",
             "key": "og:url",
-            "value": "https://card.kbcard.com/cards/products/credit-cards/kb-need-edu-card"
+            "value": "https://m.kbcard.com/cards/credit-cards/kb-need-edu-card"
           },
           {
             "kind": "meta",
@@ -83643,8 +83543,8 @@
       "liveCompletedAt": "2026-11-16T06:11:43.539Z",
       "lastChangedAt": "2026-12-08T10:48:56.388Z",
       "latest": {
-        "id": "1c7646ac-a8de-4e4e-a51e-2f083835d711",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "e3940e29-60f2-498e-b48b-7dc8660937ea",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "70e8f0ed-244e-480d-b5de-ce9e698c2652",
         "targetId": "6bf242ce-9823-4510-bb63-e9bd0c5ee0ba",
         "targetName": "My WE:SH 카드",
@@ -83663,10 +83563,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">My WE:SH 카드, 이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 1108,
+        "responseMs": 1497,
         "errorMessage": null,
-        "comparedCheckId": "c82c7786-eb24-4ea0-9327-02a113603ec2",
-        "comparedAt": "2026-12-20T04:46:38.852Z",
+        "comparedCheckId": "1c7646ac-a8de-4e4e-a51e-2f083835d711",
+        "comparedAt": "2026-12-21T05:18:46.613Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -83682,11 +83582,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:46.613Z"
+        "createdAt": "2026-12-22T06:34:00.888Z"
       },
       "lastSuccessful": {
-        "checkId": "1c7646ac-a8de-4e4e-a51e-2f083835d711",
-        "createdAt": "2026-12-21T05:18:46.613Z",
+        "checkId": "e3940e29-60f2-498e-b48b-7dc8660937ea",
+        "createdAt": "2026-12-22T06:34:00.888Z",
         "hash": "4b157df65736539e2de96bca309aa1bbc13f7585dd65c3c27a6ae575fe997ac0",
         "tokens": [
           {
@@ -97675,10 +97575,10 @@
     "8ebd43ae-830a-4ea9-89a8-db087f92b159": {
       "launchedAt": null,
       "liveCompletedAt": "2026-11-16T06:11:44.396Z",
-      "lastChangedAt": "2026-12-01T15:53:32.905Z",
+      "lastChangedAt": "2026-12-22T06:34:01.357Z",
       "latest": {
-        "id": "7f649932-90e4-44ad-a3cf-513a86840752",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "11c88049-0b96-45ad-b97e-54977fd873e1",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "8ebd43ae-830a-4ea9-89a8-db087f92b159",
         "targetId": "6bf242ce-9823-4510-bb63-e9bd0c5ee0ba",
         "targetName": "My WE:SH 카드",
@@ -97696,16 +97596,16 @@
         "bodyLiveMarkerFound": true,
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">My WE:SH 카드, 이런 분께 추천드려요</h2>",
-        "changeStatus": "UNCHANGED",
-        "responseMs": 1166,
+        "changeStatus": "CHANGED",
+        "responseMs": 930,
         "errorMessage": null,
-        "comparedCheckId": "fe0aa0f3-9e2f-4bf0-888a-b0bcc3519173",
-        "comparedAt": "2026-12-20T04:46:39.374Z",
-        "headAddedCount": 0,
-        "headRemovedCount": 0,
+        "comparedCheckId": "7f649932-90e4-44ad-a3cf-513a86840752",
+        "comparedAt": "2026-12-21T05:18:46.692Z",
+        "headAddedCount": 1,
+        "headRemovedCount": 1,
         "bodyAddedCount": 0,
         "bodyRemovedCount": 0,
-        "diffJson": null,
+        "diffJson": "{\"added\":[{\"kind\":\"meta\",\"key\":\"og:url\",\"value\":\"https://m.kbcard.com/cards/credit-cards/kb-my-wesh-card\"}],\"removed\":[{\"kind\":\"meta\",\"key\":\"og:url\",\"value\":\"https://card.kbcard.com/cards/products/credit-cards/kb-my-wesh-card\"}]}",
         "ruleResults": [
           {
             "ruleType": "HTTP_STATUS",
@@ -97716,12 +97616,12 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:46.692Z"
+        "createdAt": "2026-12-22T06:34:01.357Z"
       },
       "lastSuccessful": {
-        "checkId": "7f649932-90e4-44ad-a3cf-513a86840752",
-        "createdAt": "2026-12-21T05:18:46.692Z",
-        "hash": "7d44516a7dacbb9f60be453cb209f0ae3eb100261d71725edd74f42d6018984d",
+        "checkId": "11c88049-0b96-45ad-b97e-54977fd873e1",
+        "createdAt": "2026-12-22T06:34:01.357Z",
+        "hash": "399b0d409b69823a965f905a285e0d3f99588b1ade376ec035b4704c3537e18b",
         "tokens": [
           {
             "kind": "title",
@@ -97786,7 +97686,7 @@
           {
             "kind": "meta",
             "key": "og:url",
-            "value": "https://card.kbcard.com/cards/products/credit-cards/kb-my-wesh-card"
+            "value": "https://m.kbcard.com/cards/credit-cards/kb-my-wesh-card"
           },
           {
             "kind": "meta",
@@ -100469,10 +100369,10 @@
     "64453981-5ab0-4e5f-ad30-9e8f9102413d": {
       "launchedAt": null,
       "liveCompletedAt": null,
-      "lastChangedAt": "2026-12-08T10:48:51.735Z",
+      "lastChangedAt": "2026-12-22T06:33:55.941Z",
       "latest": {
-        "id": "e83f56d2-21c7-4a2c-a832-d8d2d698783a",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "3041cea0-6c19-47fe-81f6-0dca7c4367c9",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "64453981-5ab0-4e5f-ad30-9e8f9102413d",
         "targetId": "6c97d1ef-282c-421a-a4e8-2094a212838e",
         "targetName": "ALL point 카드",
@@ -100490,16 +100390,16 @@
         "bodyLiveMarkerFound": false,
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
-        "changeStatus": "UNCHANGED",
-        "responseMs": 2243,
+        "changeStatus": "CHANGED",
+        "responseMs": 1759,
         "errorMessage": null,
-        "comparedCheckId": "f20338d5-ebf3-4b47-a35f-a76f749677da",
-        "comparedAt": "2026-12-20T04:46:33.401Z",
+        "comparedCheckId": "e83f56d2-21c7-4a2c-a832-d8d2d698783a",
+        "comparedAt": "2026-12-21T05:18:42.120Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
-        "bodyRemovedCount": 0,
-        "diffJson": null,
+        "bodyRemovedCount": 5,
+        "diffJson": "{\"added\":[],\"removed\":[{\"kind\":\"text\",\"key\":\"li\",\"value\":\"대중교통 환급 지원\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"대중교통 환급 지원\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"}]}",
         "ruleResults": [
           {
             "ruleType": "HTTP_STATUS",
@@ -100510,12 +100410,12 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:42.120Z"
+        "createdAt": "2026-12-22T06:33:55.941Z"
       },
       "lastSuccessful": {
-        "checkId": "e83f56d2-21c7-4a2c-a832-d8d2d698783a",
-        "createdAt": "2026-12-21T05:18:42.120Z",
-        "hash": "2cda7afe6ea33ce15fd333f54aa0efd3425b787987a086c7b91ba01e1d8b1a4b",
+        "checkId": "3041cea0-6c19-47fe-81f6-0dca7c4367c9",
+        "createdAt": "2026-12-22T06:33:55.941Z",
+        "hash": "4e96d5d146407367dd72db1cc2e2f95e9d2e0e98062d728dd56e69a70e27bc74",
         "tokens": [
           {
             "kind": "title",
@@ -101881,11 +101781,6 @@
             "kind": "text",
             "key": "li",
             "value": "고유가 피해지원금"
-          },
-          {
-            "kind": "text",
-            "key": "li",
-            "value": "대중교통 환급 지원"
           },
           {
             "kind": "text",
@@ -103921,11 +103816,6 @@
             "kind": "text",
             "key": "li",
             "value": "고유가 피해지원금"
-          },
-          {
-            "kind": "text",
-            "key": "li",
-            "value": "대중교통 환급 지원"
           },
           {
             "kind": "text",
@@ -109334,16 +109224,6 @@
           },
           {
             "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
-          },
-          {
-            "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
-          },
-          {
-            "kind": "link",
             "key": "소상공인 경영안정 바우처",
             "value": "https://card.kbcard.com/BON/DVIEW/HBGV0801"
           },
@@ -111786,11 +111666,6 @@
             "kind": "link",
             "key": "고유가 피해지원금",
             "value": "https://card.kbcard.com/BON/DVIEW/HBGV1103"
-          },
-          {
-            "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
           },
           {
             "kind": "link",
@@ -114420,8 +114295,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:27.681Z",
       "latest": {
-        "id": "81958995-ce6a-4da1-9388-3c3740fa49c9",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "37604005-9188-4390-ae26-e2d46aada025",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "1c5ac6ba-dd55-4713-af80-eda4dac245f7",
         "targetId": "6c97d1ef-282c-421a-a4e8-2094a212838e",
         "targetName": "ALL point 카드",
@@ -114440,10 +114315,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1510,
+        "responseMs": 2065,
         "errorMessage": null,
-        "comparedCheckId": "12058062-fbe2-471c-bdc8-9962db5efe9f",
-        "comparedAt": "2026-12-20T04:46:33.760Z",
+        "comparedCheckId": "81958995-ce6a-4da1-9388-3c3740fa49c9",
+        "comparedAt": "2026-12-21T05:18:41.360Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -114459,11 +114334,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:41.360Z"
+        "createdAt": "2026-12-22T06:33:56.126Z"
       },
       "lastSuccessful": {
-        "checkId": "81958995-ce6a-4da1-9388-3c3740fa49c9",
-        "createdAt": "2026-12-21T05:18:41.360Z",
+        "checkId": "37604005-9188-4390-ae26-e2d46aada025",
+        "createdAt": "2026-12-22T06:33:56.126Z",
         "hash": "f0fa75c14f849d268285101aa170cdae74cdf9ebd176a8a6d080271c02e102db",
         "tokens": [
           {
@@ -116364,8 +116239,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": null,
       "latest": {
-        "id": "5a401104-ba37-4bc6-82f8-99ad50ce7bc2",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "de78e2e3-670a-42fc-8098-1e7796fb3340",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "de405dc7-0a5c-4d1e-9d93-1028db2686c8",
         "targetId": "763c388b-d1bd-4949-9a3f-4fbabe4d3c37",
         "targetName": "서비스",
@@ -116384,7 +116259,7 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "NOT_APPLICABLE",
-        "responseMs": 164,
+        "responseMs": 190,
         "errorMessage": null,
         "comparedCheckId": null,
         "comparedAt": null,
@@ -116403,17 +116278,17 @@
             "message": "페이지 오픈 대기 중입니다."
           }
         ],
-        "createdAt": "2026-12-21T05:18:50.656Z"
+        "createdAt": "2026-12-22T06:34:07.032Z"
       },
       "lastSuccessful": null
     },
     "ccd04d1d7fbc346be2a4dd4dd93069c1": {
       "launchedAt": null,
       "liveCompletedAt": null,
-      "lastChangedAt": "2026-12-08T10:49:03.993Z",
+      "lastChangedAt": "2026-12-22T06:34:07.485Z",
       "latest": {
-        "id": "263a35bb-f1e2-4a04-850f-0e3399a04347",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "7db5653a-64df-4dfa-aab9-2b63521b9d5e",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "ccd04d1d7fbc346be2a4dd4dd93069c1",
         "targetId": "763c388b-d1bd-4949-9a3f-4fbabe4d3c37",
         "targetName": "서비스",
@@ -116431,16 +116306,16 @@
         "bodyLiveMarkerFound": false,
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
-        "changeStatus": "UNCHANGED",
-        "responseMs": 1025,
+        "changeStatus": "CHANGED",
+        "responseMs": 394,
         "errorMessage": null,
-        "comparedCheckId": "b874c2f3-8adf-4a66-8053-54d512eecfe6",
-        "comparedAt": "2026-12-20T04:46:45.689Z",
+        "comparedCheckId": "263a35bb-f1e2-4a04-850f-0e3399a04347",
+        "comparedAt": "2026-12-21T05:18:51.642Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
-        "bodyRemovedCount": 0,
-        "diffJson": null,
+        "bodyRemovedCount": 5,
+        "diffJson": "{\"added\":[],\"removed\":[{\"kind\":\"text\",\"key\":\"li\",\"value\":\"대중교통 환급 지원\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"대중교통 환급 지원\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"}]}",
         "ruleResults": [
           {
             "ruleType": "HTTP_STATUS",
@@ -116451,12 +116326,12 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:51.642Z"
+        "createdAt": "2026-12-22T06:34:07.485Z"
       },
       "lastSuccessful": {
-        "checkId": "263a35bb-f1e2-4a04-850f-0e3399a04347",
-        "createdAt": "2026-12-21T05:18:51.642Z",
-        "hash": "0d37447e79ccc1f278fa352ace7038502bce2c5846c8c28d7c0a6bef9c4d6301",
+        "checkId": "7db5653a-64df-4dfa-aab9-2b63521b9d5e",
+        "createdAt": "2026-12-22T06:34:07.485Z",
+        "hash": "aa63db810c566de90e56c253ba5cc34a20e33b5105b512e14d71896c355336e7",
         "tokens": [
           {
             "kind": "title",
@@ -117802,11 +117677,6 @@
             "kind": "text",
             "key": "li",
             "value": "고유가 피해지원금"
-          },
-          {
-            "kind": "text",
-            "key": "li",
-            "value": "대중교통 환급 지원"
           },
           {
             "kind": "text",
@@ -119842,11 +119712,6 @@
             "kind": "text",
             "key": "li",
             "value": "고유가 피해지원금"
-          },
-          {
-            "kind": "text",
-            "key": "li",
-            "value": "대중교통 환급 지원"
           },
           {
             "kind": "text",
@@ -123915,16 +123780,6 @@
           },
           {
             "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
-          },
-          {
-            "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
-          },
-          {
-            "kind": "link",
             "key": "소상공인 경영안정 바우처",
             "value": "https://card.kbcard.com/BON/DVIEW/HBGV0801"
           },
@@ -126370,11 +126225,6 @@
           },
           {
             "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
-          },
-          {
-            "kind": "link",
             "key": "소상공인 경영안정 바우처",
             "value": "https://card.kbcard.com/BON/DVIEW/HBGV0801"
           },
@@ -128716,8 +128566,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": null,
       "latest": {
-        "id": "00ee7eb8-4847-4443-9f54-a4909d9e510e",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "31fbadec-54d0-439d-b86f-2d1f49684b65",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "45b57bad17f4bbfdb5cc5db4399d6aff",
         "targetId": "855f0b69537a077bfaa438388fac9a6e",
         "targetName": "이벤트 10월",
@@ -128736,7 +128586,7 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "NOT_APPLICABLE",
-        "responseMs": 404,
+        "responseMs": 562,
         "errorMessage": null,
         "comparedCheckId": null,
         "comparedAt": null,
@@ -128755,7 +128605,7 @@
             "message": "페이지 오픈 대기 중입니다."
           }
         ],
-        "createdAt": "2026-12-21T05:18:51.453Z"
+        "createdAt": "2026-12-22T06:34:08.293Z"
       },
       "lastSuccessful": null
     },
@@ -128764,8 +128614,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": null,
       "latest": {
-        "id": "5bdd8a77-79dd-4557-ab17-fdd91b47ac55",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "83ba188f-7f4c-45a0-aac9-bbc99bf19505",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "b7f29a5a39ab16895d268b8da1abe58b",
         "targetId": "855f0b69537a077bfaa438388fac9a6e",
         "targetName": "이벤트 10월",
@@ -128784,7 +128634,7 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "NOT_APPLICABLE",
-        "responseMs": 162,
+        "responseMs": 186,
         "errorMessage": null,
         "comparedCheckId": null,
         "comparedAt": null,
@@ -128803,7 +128653,7 @@
             "message": "페이지 오픈 대기 중입니다."
           }
         ],
-        "createdAt": "2026-12-21T05:18:51.526Z"
+        "createdAt": "2026-12-22T06:34:07.918Z"
       },
       "lastSuccessful": null
     },
@@ -128812,8 +128662,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-08T10:49:00.489Z",
       "latest": {
-        "id": "33b5cbcf-155d-46dd-9c73-88e4cf479a61",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "0919032f-3153-4e6b-a5f4-05e4c3153f60",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "1bdbffb4-b7ee-441d-acbb-c11aa778a231",
         "targetId": "a21ecf12-1a64-40d4-855d-b6f1b81a8ba8",
         "targetName": "HERITAGE Classic(스카이패스형)",
@@ -128832,10 +128682,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 538,
+        "responseMs": 450,
         "errorMessage": null,
-        "comparedCheckId": "b4f6eb9d-6434-4f78-bef3-bf52bb26a2df",
-        "comparedAt": "2026-12-20T04:46:41.036Z",
+        "comparedCheckId": "33b5cbcf-155d-46dd-9c73-88e4cf479a61",
+        "comparedAt": "2026-12-21T05:18:48.671Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -128851,11 +128701,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:48.671Z"
+        "createdAt": "2026-12-22T06:34:03.782Z"
       },
       "lastSuccessful": {
-        "checkId": "33b5cbcf-155d-46dd-9c73-88e4cf479a61",
-        "createdAt": "2026-12-21T05:18:48.671Z",
+        "checkId": "0919032f-3153-4e6b-a5f4-05e4c3153f60",
+        "createdAt": "2026-12-22T06:34:03.782Z",
         "hash": "aa7594987d0db20faaee15c130a436957038a7cb58c65151efd90983bd9c1f95",
         "tokens": [
           {
@@ -143756,8 +143606,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:35.069Z",
       "latest": {
-        "id": "a9a03824-3c76-422b-9e0e-875642ab10e5",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "ca42b19f-774e-4cd8-858e-55f92ffecc6f",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "78383cd1-8504-4fd8-b0b4-4fbc3635b01e",
         "targetId": "a21ecf12-1a64-40d4-855d-b6f1b81a8ba8",
         "targetName": "HERITAGE Classic(스카이패스형)",
@@ -143776,10 +143626,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 461,
+        "responseMs": 1036,
         "errorMessage": null,
-        "comparedCheckId": "61f56651-ee65-4440-a301-e8a9a4e896ae",
-        "comparedAt": "2026-12-20T04:46:41.711Z",
+        "comparedCheckId": "a9a03824-3c76-422b-9e0e-875642ab10e5",
+        "comparedAt": "2026-12-21T05:18:48.907Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -143795,11 +143645,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:48.907Z"
+        "createdAt": "2026-12-22T06:34:04.432Z"
       },
       "lastSuccessful": {
-        "checkId": "a9a03824-3c76-422b-9e0e-875642ab10e5",
-        "createdAt": "2026-12-21T05:18:48.907Z",
+        "checkId": "ca42b19f-774e-4cd8-858e-55f92ffecc6f",
+        "createdAt": "2026-12-22T06:34:04.432Z",
         "hash": "7aa94b8a43d772cf1cdea23d25a4842ec447a5a6d6aafc67d9551deff223144d",
         "tokens": [
           {
@@ -145665,8 +145515,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-08T10:48:52.409Z",
       "latest": {
-        "id": "30ff1697-b1a1-4f04-9adf-2b9bf96e58a5",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "128d6a71-6828-40be-9bf3-60139b168920",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "1a874d68-15d0-4e4c-bd29-6ebecf90e52a",
         "targetId": "a710c22f-7ed7-4f06-9334-abdfff7788ee",
         "targetName": "YOU Prime 카드",
@@ -145685,10 +145535,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1309,
+        "responseMs": 1097,
         "errorMessage": null,
-        "comparedCheckId": "97e498c4-a5d5-4eef-9003-7c4049251e70",
-        "comparedAt": "2026-12-20T04:46:34.439Z",
+        "comparedCheckId": "30ff1697-b1a1-4f04-9adf-2b9bf96e58a5",
+        "comparedAt": "2026-12-21T05:18:42.782Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -145704,11 +145554,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:42.782Z"
+        "createdAt": "2026-12-22T06:33:56.554Z"
       },
       "lastSuccessful": {
-        "checkId": "30ff1697-b1a1-4f04-9adf-2b9bf96e58a5",
-        "createdAt": "2026-12-21T05:18:42.782Z",
+        "checkId": "128d6a71-6828-40be-9bf3-60139b168920",
+        "createdAt": "2026-12-22T06:33:56.554Z",
         "hash": "b1d02723d052fec9e756201d0332718197616f3f1732d574c5055525b90ecd90",
         "tokens": [
           {
@@ -160819,8 +160669,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:28.910Z",
       "latest": {
-        "id": "5f06fea5-0016-474a-b742-02e6c06942a4",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "76144a93-4474-4a25-98ec-9d94c47e500a",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "ff46ae32-0a90-4beb-b8e0-4debf4b3b397",
         "targetId": "a710c22f-7ed7-4f06-9334-abdfff7788ee",
         "targetName": "YOU Prime 카드",
@@ -160839,10 +160689,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1002,
+        "responseMs": 1153,
         "errorMessage": null,
-        "comparedCheckId": "58aed04d-bb02-47af-82c6-85eff7d75c97",
-        "comparedAt": "2026-12-20T04:46:34.702Z",
+        "comparedCheckId": "5f06fea5-0016-474a-b742-02e6c06942a4",
+        "comparedAt": "2026-12-21T05:18:42.666Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -160858,11 +160708,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:42.666Z"
+        "createdAt": "2026-12-22T06:33:57.127Z"
       },
       "lastSuccessful": {
-        "checkId": "5f06fea5-0016-474a-b742-02e6c06942a4",
-        "createdAt": "2026-12-21T05:18:42.666Z",
+        "checkId": "76144a93-4474-4a25-98ec-9d94c47e500a",
+        "createdAt": "2026-12-22T06:33:57.127Z",
         "hash": "95ba99fa2e8bcdb497ec9f95e1d54b56a37b09724d94e2fe28c86fcf6eb5c301",
         "tokens": [
           {
@@ -162841,10 +162691,10 @@
     "eb730105-e4a1-4995-b8bc-5f685b2ba79b": {
       "launchedAt": null,
       "liveCompletedAt": null,
-      "lastChangedAt": "2026-12-21T05:18:45.910Z",
+      "lastChangedAt": "2026-12-22T06:34:00.491Z",
       "latest": {
-        "id": "dfc390de-19a2-457e-b907-74d3b45c0993",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "284511b7-9d31-45dd-b73c-a1fb66944751",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "eb730105-e4a1-4995-b8bc-5f685b2ba79b",
         "targetId": "ab9fa5b9-3ed4-417d-b62a-b5ec7862e32f",
         "targetName": "WE:SH Travel",
@@ -162863,15 +162713,15 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "CHANGED",
-        "responseMs": 1212,
+        "responseMs": 1471,
         "errorMessage": null,
-        "comparedCheckId": "0e9060d9-50af-42da-ac1b-ad62b6d1b07c",
-        "comparedAt": "2026-12-20T04:46:37.520Z",
+        "comparedCheckId": "dfc390de-19a2-457e-b907-74d3b45c0993",
+        "comparedAt": "2026-12-21T05:18:45.910Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
-        "bodyAddedCount": 16,
-        "bodyRemovedCount": 7,
-        "diffJson": "{\"added\":[{\"kind\":\"text\",\"key\":\"td\",\"value\":\"대한항공\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"온라인 항공 : 대한항공\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"취소금액은 취소전표가 당사에 접수된 월의 실적에서 차감 ※ 예시) 4월 이용금액 5만원 취소 시, 취소 전표가 5월에 KB국민카드에 접수된 경우 5월 이용실적에서 5만원 차감\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"가족카드 연회비는 별도로 청구되지 않으며, 가족카드 최대 발급 가능 매수는 별도 제한이 없습니다.\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"가족카드 부가서비스 이용 조건 및 제공 범위는 본인회원 카드의 이용 조건 및 제공 범위와 동일하며 합산 관리됩니다.\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"가족카드 연말정산 시 가족카드 ‘신용카드 등 사용금액’은 가족카드 명의자(카드 앞(뒷)면에 표기된 이름)의 ‘신용카드 등 사용금액’으로 포함됩니다. 연간 소득금액기준은 국세청 기준에 따릅니다.\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"본인회원이 고객센터를 통해 가족회원 앞 SMS서비스 신청이 가능하며, 가족카드 이용대금은 본인회원 이용대금명세서에 합산 청구 됩니다.(단, 가족카드 결제계좌를 별도로 운영하는 경우는 제외합니다.)\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"가족카드 이용금액에 따른 포인트는 본인회원의 포인트에 적립되어 관리되며, 본인회원이 고객센터 또는 홈페이지/모바일앱을 통해 신청 시 타 회원에게 양도 가능합니다. (단, 포인트 양도는 KB포인트리에 한해 이용이 가능합니다.)\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"이혼, 사망, 파양 등 가족관계 변동 시에는 KB국민카드 고객센터 또는 영업점을 통해 가족관계 변동사실을 신고하여야 합니다.\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"가족관계가 변동이 되었음에도 가족카드를 정지 또는 해지하지 않은 경우 본인회원에게 의도하지 않은 카드사용 및 책임이 발생할 수 있습니다. 가족카드 정지 또는 해지는 KB국민카드 고객센터, 영업점, 홈페이지/모바일앱을 통해 처리 가능합니다.(홈페이지/모바일앱은 본인회원만 가능)\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"본인회원이 요청할 경우 가족회원의 동의 없이 가족카드가 한도감액·정지·해지될 수 있으며, 이 경우 즉시 그 사실을 본인회원과 가족 회원에게 안내합니다.(단, 연락 가능한 휴대폰번호가 없는 경우는 제외합니다.)\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"개인회원 표준약관 제7조(카드이용정지) ①항의 사유로 본인회원 카드가 이용정지 되는 경우 가족카드도 정지가 되며, 본인회원의 카드 해지(탈회) 시 가족카드도 해지됩니다.\"},{\"kind\":\"text\",\"key\":\"p\",\"value\":\"1-2. 제휴업체의 휴업·파산·경영상의 위기로 인해 불가피 하게 부가서비스를 축소·변경하는 경우로서 다른 제휴업체를 통해 같은 종류의 유사한 부가서비스 제공이 불가한 경우\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"카드사가 부가서비스를 변경하는 경우 변경 사유, 변경 내용 등을 사유 발생 즉시 서면교부, 우편 또는 전자우편, 전화 또는 팩스, 휴대폰 메시지 또는 이에 준하는 전자적 의사 표시 중 서로 다른 2가지 이상의 방법으로 고지하여 드립니다. 다만, 상기 3호의 경우 부가서비스 변경일 6개월 이전부터 서면교부, 우편 또는 전자우편, 전화 또는 팩스, 휴대폰 메시지 또는 이에 준하는 전자적 의사표시 중 서로 다른 2가지 이상의 방법으로 매월 고지하여 드립니다.\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"해외원화결제(DCC) 차단 서비스 이용방법 : KB국민카드 홈페이지/모바일앱 > 서비스 > 해외이용서비스 > 해외원화결제차단서비스\"},{\"kind\":\"text\",\"key\":\"p\",\"value\":\"여신금융협회 심의필 제 2026-C1a-19097호(2026.12.17)준법감시인 심의필 제261204-03919-PIF호(2026.12.04)\"}],\"removed\":[{\"kind\":\"text\",\"key\":\"td\",\"value\":\"대한항공, 아시아나\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"온라인 항공 : 대한항공, 아시아나\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"취소금액은 취소전표가 당사에 접수된 월의 실적에서 차감\"},{\"kind\":\"text\",\"key\":\"p\",\"value\":\"본인 카드만 발급 가능\"},{\"kind\":\"text\",\"key\":\"p\",\"value\":\"1-2. 제휴업체의 휴업·파산·경영상의 위기로 인해 불가피 하게 부가서비스를 축소·변경하는 경우로서 다른 제휴업체를 통해 동종의 유사한 부가서비스 제공이 불가한 경우\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"카드사가 부가서비스를 변경하는 경우 변경 사유, 변경 내용 등을 사유 발생 즉시 서면교부, 우편 또는 전자우편, 전화 또는 팩스, 휴대폰 메시지 또는 이에 준하는 전자적 의사 표시 중 2가지 이상의 방법으로 고지하여 드립니다. 다만, 상기 3호의 경우 부가서비스 변경일 6개월 이전부터 서면교부, 우편 또는 전자우편, 전화 또는 팩스, 휴대폰 메시지 또는 이에 준하는 전자적 의사표시 중 2가지 이상의 방법으로 매월 고지하여 드립니다.\"},{\"kind\":\"text\",\"key\":\"p\",\"value\":\"여신금융협회심의필 제2024-C1h-03226호(2024.03.26) 준법감시인 심의필 240930-04939-HPP(2024.09.30)\"}]}",
+        "bodyAddedCount": 0,
+        "bodyRemovedCount": 5,
+        "diffJson": "{\"added\":[],\"removed\":[{\"kind\":\"text\",\"key\":\"li\",\"value\":\"대중교통 환급 지원\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"대중교통 환급 지원\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"}]}",
         "ruleResults": [
           {
             "ruleType": "HTTP_STATUS",
@@ -162882,12 +162732,12 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:45.910Z"
+        "createdAt": "2026-12-22T06:34:00.491Z"
       },
       "lastSuccessful": {
-        "checkId": "dfc390de-19a2-457e-b907-74d3b45c0993",
-        "createdAt": "2026-12-21T05:18:45.910Z",
-        "hash": "ddc6da06699907a1cde1c76953a0161615815985eac1c6cfb2984442d6d117c5",
+        "checkId": "284511b7-9d31-45dd-b73c-a1fb66944751",
+        "createdAt": "2026-12-22T06:34:00.491Z",
+        "hash": "355a847cef000786851be2a9df65da1bbc8d04fdc9a6ec33f1aa8fcaffc04420",
         "tokens": [
           {
             "kind": "title",
@@ -164253,11 +164103,6 @@
             "kind": "text",
             "key": "li",
             "value": "고유가 피해지원금"
-          },
-          {
-            "kind": "text",
-            "key": "li",
-            "value": "대중교통 환급 지원"
           },
           {
             "kind": "text",
@@ -166293,11 +166138,6 @@
             "kind": "text",
             "key": "li",
             "value": "고유가 피해지원금"
-          },
-          {
-            "kind": "text",
-            "key": "li",
-            "value": "대중교통 환급 지원"
           },
           {
             "kind": "text",
@@ -172301,16 +172141,6 @@
           },
           {
             "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
-          },
-          {
-            "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
-          },
-          {
-            "kind": "link",
             "key": "소상공인 경영안정 바우처",
             "value": "https://card.kbcard.com/BON/DVIEW/HBGV0801"
           },
@@ -174753,11 +174583,6 @@
             "kind": "link",
             "key": "고유가 피해지원금",
             "value": "https://card.kbcard.com/BON/DVIEW/HBGV1103"
-          },
-          {
-            "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
           },
           {
             "kind": "link",
@@ -177402,8 +177227,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-21T05:18:46.505Z",
       "latest": {
-        "id": "77abc52c-ffd1-44f8-b158-79547807c058",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "3524c1e3-ccc8-40a5-a0f7-147a454a6a09",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "119352b3-dbfe-4676-88a9-0e3e64d39abc",
         "targetId": "ab9fa5b9-3ed4-417d-b62a-b5ec7862e32f",
         "targetName": "WE:SH Travel",
@@ -177421,16 +177246,16 @@
         "bodyLiveMarkerFound": false,
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
-        "changeStatus": "CHANGED",
-        "responseMs": 1233,
+        "changeStatus": "UNCHANGED",
+        "responseMs": 1918,
         "errorMessage": null,
-        "comparedCheckId": "41bc291b-9c5e-4ec1-b8ff-494b6390e42f",
-        "comparedAt": "2026-12-20T04:46:37.613Z",
+        "comparedCheckId": "77abc52c-ffd1-44f8-b158-79547807c058",
+        "comparedAt": "2026-12-21T05:18:46.505Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
-        "bodyAddedCount": 14,
-        "bodyRemovedCount": 5,
-        "diffJson": "{\"added\":[{\"kind\":\"text\",\"key\":\"li\",\"value\":\"취소금액은 취소전표가 당사에 접수된 월의 실적에서 차감 ※ 예시) 4월 이용금액 5만원 취소 시, 취소 전표가 5월에 KB국민카드에 접수된 경우 5월 이용실적에서 5만원 차감\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"가족카드 연회비는 별도로 청구되지 않으며, 가족카드 최대 발급 가능 매수는 별도 제한이 없습니다.\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"가족카드 부가서비스 이용 조건 및 제공 범위는 본인회원 카드의 이용 조건 및 제공 범위와 동일하며 합산 관리됩니다.\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"가족카드 연말정산 시 가족카드 ‘신용카드 등 사용금액’은 가족카드 명의자(카드 앞(뒷)면에 표기된 이름)의 ‘신용카드 등 사용금액’으로 포함됩니다. 연간 소득금액기준은 국세청 기준에 따릅니다.\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"본인회원이 고객센터를 통해 가족회원 앞 SMS서비스 신청이 가능하며, 가족카드 이용대금은 본인회원 이용대금명세서에 합산 청구 됩니다.(단, 가족카드 결제계좌를 별도로 운영하는 경우는 제외합니다.)\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"가족카드 이용금액에 따른 포인트는 본인회원의 포인트에 적립되어 관리되며, 본인회원이 고객센터 또는 홈페이지/모바일앱을 통해 신청 시 타 회원에게 양도 가능합니다. (단, 포인트 양도는 KB포인트리에 한해 이용이 가능합니다.)\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"이혼, 사망, 파양 등 가족관계 변동 시에는 KB국민카드 고객센터 또는 영업점을 통해 가족관계 변동사실을 신고하여야 합니다.\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"가족관계가 변동이 되었음에도 가족카드를 정지 또는 해지하지 않은 경우 본인회원에게 의도하지 않은 카드사용 및 책임이 발생할 수 있습니다. 가족카드 정지 또는 해지는 KB국민카드 고객센터, 영업점, 홈페이지/모바일앱을 통해 처리 가능합니다.(홈페이지/모바일앱은 본인회원만 가능)\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"본인회원이 요청할 경우 가족회원의 동의 없이 가족카드가 한도감액·정지·해지될 수 있으며, 이 경우 즉시 그 사실을 본인회원과 가족 회원에게 안내합니다.(단, 연락 가능한 휴대폰번호가 없는 경우는 제외합니다.)\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"개인회원 표준약관 제7조(카드이용정지) ①항의 사유로 본인회원 카드가 이용정지 되는 경우 가족카드도 정지가 되며, 본인회원의 카드 해지(탈회) 시 가족카드도 해지됩니다.\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"해외원화결제(DCC) 차단 서비스 이용방법 : KB국민카드 홈페이지/모바일앱 > 서비스 > 해외이용서비스 > 해외원화결제차단서비스\"},{\"kind\":\"text\",\"key\":\"p\",\"value\":\"1의2.제휴업체의 휴업·파산·경영상의 위기로 인해 불가피하게 부가서비스를 축소·변경하는 경우로서 다른 제휴업체를 통해 같은 종류의 유사한 부가서비스 제공이 불가한 경우\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"카드사가 부가서비스를 변경하는 경우 변경 사유, 변경 내용 등을 사유 발생 즉시 서면교부, 우편 또는 전자우편, 전화 또는 팩스, 휴대폰 메시지 또는 이에 준하는 전자적 의사 표시 중 서로 다른 2가지 이상의 방법으로 고지하여 드립니다. 다만, 상기 3호의 경우 부가서비스 변경일 6개월 이전부터 서면교부, 우편 또는 전자우편, 전화 또는 팩스, 휴대폰 메시지 또는 이에 준하는 전자적 의사표시 중 서로 다른 2가지 이상의 방법 으로 매월 고지하여 드립니다.\"},{\"kind\":\"text\",\"key\":\"p\",\"value\":\"여신금융협회 심의필 제 2026-C1a-19097호(2026.12.17)준법감시인 심의필 제261204-03919-PIF호(2026.12.04)\"}],\"removed\":[{\"kind\":\"text\",\"key\":\"li\",\"value\":\"취소금액은 취소전표가 KB국민카드에 접수된 월의 실적에서 차감\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"KB국민 WE:SH Travel 카드는 가족카드 발급 불가합니다.(본인카드만 발급 가능)\"},{\"kind\":\"text\",\"key\":\"p\",\"value\":\"1의2.제휴업체의 휴업·파산·경영상의 위기로 인해 불가피하게 부가서비스를 축소·변경하는 경우로서 다른 제휴업체를 통해 동종의 유사한 부가서비스 제공이 불가한 경우\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"카드사가 부가서비스를 변경하는 경우 변경 사유, 변경 내용 등을 사유 발생 즉시 서면교부, 우편 또는 전자우편, 전화 또는 팩스, 휴대폰 메시지 또는 이에 준하는 전자적 의사 표시 중 2가지 이상의 방법으로 고지하여 드립니다. 다만, 상기 3호의 경우 부가서비스 변경일 6개월 이전부터 서면교부, 우편 또는 전자우편, 전화 또는 팩스, 휴대폰 메시지 또는 이에 준하는 전자적 의사표시 중 2가지 이상의 방법 으로 매월 고지하여 드립니다.\"},{\"kind\":\"text\",\"key\":\"p\",\"value\":\"여신금융협회심의필 제2024-C1h-03226호(2024.03.26) 준법감시인 심의필 240930-04939-HPP(2024.09.30)\"}]}",
+        "bodyAddedCount": 0,
+        "bodyRemovedCount": 0,
+        "diffJson": null,
         "ruleResults": [
           {
             "ruleType": "HTTP_STATUS",
@@ -177441,11 +177266,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:46.505Z"
+        "createdAt": "2026-12-22T06:34:00.921Z"
       },
       "lastSuccessful": {
-        "checkId": "77abc52c-ffd1-44f8-b158-79547807c058",
-        "createdAt": "2026-12-21T05:18:46.505Z",
+        "checkId": "3524c1e3-ccc8-40a5-a0f7-147a454a6a09",
+        "createdAt": "2026-12-22T06:34:00.921Z",
         "hash": "9addb11224a8eccf4518434850c0acd52caefd7c7b0510db7e84bf8a0a13b53b",
         "tokens": [
           {
@@ -179339,10 +179164,10 @@
     "27f46e5f-feab-4c61-9b17-4e82b91c3b1b": {
       "launchedAt": null,
       "liveCompletedAt": null,
-      "lastChangedAt": "2026-12-08T10:48:54.103Z",
+      "lastChangedAt": "2026-12-22T06:33:58.280Z",
       "latest": {
-        "id": "29c6bf10-8a44-4c3c-a2bc-a7dd1f0174e7",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "fa277ad4-2d3b-4ac1-97cd-9054f87b7324",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "27f46e5f-feab-4c61-9b17-4e82b91c3b1b",
         "targetId": "aee77a45-fdde-4c1f-a82f-419336a1ab18",
         "targetName": "YOU Wish up 카드",
@@ -179360,16 +179185,16 @@
         "bodyLiveMarkerFound": false,
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
-        "changeStatus": "UNCHANGED",
-        "responseMs": 438,
+        "changeStatus": "CHANGED",
+        "responseMs": 1057,
         "errorMessage": null,
-        "comparedCheckId": "345d9c4a-3ae1-4f4b-a408-1b2c2dfd8f83",
-        "comparedAt": "2026-12-20T04:46:35.669Z",
+        "comparedCheckId": "29c6bf10-8a44-4c3c-a2bc-a7dd1f0174e7",
+        "comparedAt": "2026-12-21T05:18:43.327Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
-        "bodyRemovedCount": 0,
-        "diffJson": null,
+        "bodyRemovedCount": 5,
+        "diffJson": "{\"added\":[],\"removed\":[{\"kind\":\"text\",\"key\":\"li\",\"value\":\"대중교통 환급 지원\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"대중교통 환급 지원\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"}]}",
         "ruleResults": [
           {
             "ruleType": "HTTP_STATUS",
@@ -179380,12 +179205,12 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:43.327Z"
+        "createdAt": "2026-12-22T06:33:58.280Z"
       },
       "lastSuccessful": {
-        "checkId": "29c6bf10-8a44-4c3c-a2bc-a7dd1f0174e7",
-        "createdAt": "2026-12-21T05:18:43.327Z",
-        "hash": "2801c66f0bded3a2d0e591ab587521876ba3e5c705a29ac79b2da5c1165ec8dc",
+        "checkId": "fa277ad4-2d3b-4ac1-97cd-9054f87b7324",
+        "createdAt": "2026-12-22T06:33:58.280Z",
+        "hash": "11e5784ae66910684c4d8f776e0ad5199a75a76d1fa1832186d4611ed40c1c22",
         "tokens": [
           {
             "kind": "title",
@@ -180751,11 +180576,6 @@
             "kind": "text",
             "key": "li",
             "value": "고유가 피해지원금"
-          },
-          {
-            "kind": "text",
-            "key": "li",
-            "value": "대중교통 환급 지원"
           },
           {
             "kind": "text",
@@ -182791,11 +182611,6 @@
             "kind": "text",
             "key": "li",
             "value": "고유가 피해지원금"
-          },
-          {
-            "kind": "text",
-            "key": "li",
-            "value": "대중교통 환급 지원"
           },
           {
             "kind": "text",
@@ -188789,16 +188604,6 @@
           },
           {
             "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
-          },
-          {
-            "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
-          },
-          {
-            "kind": "link",
             "key": "소상공인 경영안정 바우처",
             "value": "https://card.kbcard.com/BON/DVIEW/HBGV0801"
           },
@@ -191241,11 +191046,6 @@
             "kind": "link",
             "key": "고유가 피해지원금",
             "value": "https://card.kbcard.com/BON/DVIEW/HBGV1103"
-          },
-          {
-            "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
           },
           {
             "kind": "link",
@@ -193870,8 +193670,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:30.667Z",
       "latest": {
-        "id": "39d4fb1e-52ec-40d4-b806-4b86ccb35e15",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "29bea1bf-de9b-4579-9acf-851d85d705b5",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "65ae2ae0-6609-42a3-aa4a-6a9d9e620da4",
         "targetId": "aee77a45-fdde-4c1f-a82f-419336a1ab18",
         "targetName": "YOU Wish up 카드",
@@ -193890,10 +193690,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1522,
+        "responseMs": 1020,
         "errorMessage": null,
-        "comparedCheckId": "11b3b616-b614-427e-8071-235bf6a79496",
-        "comparedAt": "2026-12-20T04:46:36.549Z",
+        "comparedCheckId": "39d4fb1e-52ec-40d4-b806-4b86ccb35e15",
+        "comparedAt": "2026-12-21T05:18:44.509Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -193909,11 +193709,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:44.509Z"
+        "createdAt": "2026-12-22T06:33:58.310Z"
       },
       "lastSuccessful": {
-        "checkId": "39d4fb1e-52ec-40d4-b806-4b86ccb35e15",
-        "createdAt": "2026-12-21T05:18:44.509Z",
+        "checkId": "29bea1bf-de9b-4579-9acf-851d85d705b5",
+        "createdAt": "2026-12-22T06:33:58.310Z",
         "hash": "c738b7b2beab7704eced6b2d33e8073aa07650b021b97809bd5a895d5289f2dd",
         "tokens": [
           {
@@ -195764,8 +195564,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-08T10:48:56.835Z",
       "latest": {
-        "id": "6e2b4a09-8003-4e7b-8c2f-3362a2f15ade",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "1ce77c72-8042-481d-96c7-1836bb9ad8cf",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "55e07fac-79e6-4ccb-a6c6-38a1519deae8",
         "targetId": "ba3c273b-bf19-44d9-a4ef-c79f1dac16b9",
         "targetName": "굿데이올림카드",
@@ -195784,10 +195584,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 872,
+        "responseMs": 1065,
         "errorMessage": null,
-        "comparedCheckId": "34728f60-b4c4-43cf-b33d-6c494fa71f25",
-        "comparedAt": "2026-12-20T04:46:38.503Z",
+        "comparedCheckId": "6e2b4a09-8003-4e7b-8c2f-3362a2f15ade",
+        "comparedAt": "2026-12-21T05:18:46.874Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -195803,11 +195603,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:46.874Z"
+        "createdAt": "2026-12-22T06:34:01.636Z"
       },
       "lastSuccessful": {
-        "checkId": "6e2b4a09-8003-4e7b-8c2f-3362a2f15ade",
-        "createdAt": "2026-12-21T05:18:46.874Z",
+        "checkId": "1ce77c72-8042-481d-96c7-1836bb9ad8cf",
+        "createdAt": "2026-12-22T06:34:01.636Z",
         "hash": "04b4f2a2e0b81ecfc4abc7ed8f0fd6663e07d61e1526e0fec56a5bdd969fe16d",
         "tokens": [
           {
@@ -210188,8 +209988,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:33.223Z",
       "latest": {
-        "id": "246d4561-7839-459e-a892-dccc6c75c52d",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "5fa1316a-1eb5-4430-8adb-d9623b05f5ff",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "99506875-e7b5-49a6-aa7d-d9ed9e4cf5ba",
         "targetId": "ba3c273b-bf19-44d9-a4ef-c79f1dac16b9",
         "targetName": "굿데이올림카드",
@@ -210208,10 +210008,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 924,
+        "responseMs": 1417,
         "errorMessage": null,
-        "comparedCheckId": "f8aab02b-a7c6-4bfa-bf9c-464a0c264209",
-        "comparedAt": "2026-12-20T04:46:39.946Z",
+        "comparedCheckId": "246d4561-7839-459e-a892-dccc6c75c52d",
+        "comparedAt": "2026-12-21T05:18:47.467Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -210227,11 +210027,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:47.467Z"
+        "createdAt": "2026-12-22T06:34:02.328Z"
       },
       "lastSuccessful": {
-        "checkId": "246d4561-7839-459e-a892-dccc6c75c52d",
-        "createdAt": "2026-12-21T05:18:47.467Z",
+        "checkId": "5fa1316a-1eb5-4430-8adb-d9623b05f5ff",
+        "createdAt": "2026-12-22T06:34:02.328Z",
         "hash": "ad25bac7386df7ab918daf15e9bbcfcef604153e9ad198c16f6f2f053d211aed",
         "tokens": [
           {
@@ -212502,8 +212302,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-08T10:48:55.648Z",
       "latest": {
-        "id": "b0070069-318e-4cd1-abf7-0b3118237342",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "41923520-1b62-475c-996d-af8ee233a220",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "a1c82600-76ec-46e4-93ef-f8bc6778b034",
         "targetId": "bec4c3be-5c44-4585-a6a3-5fc7ffc3a7b0",
         "targetName": "NEED Global 카드",
@@ -212522,10 +212322,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 502,
+        "responseMs": 496,
         "errorMessage": null,
-        "comparedCheckId": "b62fcb51-c3af-42fe-b276-6edf3d555037",
-        "comparedAt": "2026-12-20T04:46:36.951Z",
+        "comparedCheckId": "b0070069-318e-4cd1-abf7-0b3118237342",
+        "comparedAt": "2026-12-21T05:18:44.207Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -212541,11 +212341,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:44.207Z"
+        "createdAt": "2026-12-22T06:33:58.861Z"
       },
       "lastSuccessful": {
-        "checkId": "b0070069-318e-4cd1-abf7-0b3118237342",
-        "createdAt": "2026-12-21T05:18:44.207Z",
+        "checkId": "41923520-1b62-475c-996d-af8ee233a220",
+        "createdAt": "2026-12-22T06:33:58.861Z",
         "hash": "59efa256be9578f6a865ea47ec9c6983af0bca6bb8a3ec1e6774b4741dd5f805",
         "tokens": [
           {
@@ -225896,8 +225696,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:30.831Z",
       "latest": {
-        "id": "1655cdef-eccc-489d-a4d8-de588c3a01a2",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "03afce63-9de9-494f-807f-9c47ac03c94c",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "556d6d77-9c95-4b36-9826-ae45ff7b9f6b",
         "targetId": "bec4c3be-5c44-4585-a6a3-5fc7ffc3a7b0",
         "targetName": "NEED Global 카드",
@@ -225916,10 +225716,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1553,
+        "responseMs": 442,
         "errorMessage": null,
-        "comparedCheckId": "8dee087a-33dc-4614-99a5-37f38204b770",
-        "comparedAt": "2026-12-20T04:46:37.183Z",
+        "comparedCheckId": "1655cdef-eccc-489d-a4d8-de588c3a01a2",
+        "comparedAt": "2026-12-21T05:18:45.399Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -225935,11 +225735,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:45.399Z"
+        "createdAt": "2026-12-22T06:33:58.773Z"
       },
       "lastSuccessful": {
-        "checkId": "1655cdef-eccc-489d-a4d8-de588c3a01a2",
-        "createdAt": "2026-12-21T05:18:45.399Z",
+        "checkId": "03afce63-9de9-494f-807f-9c47ac03c94c",
+        "createdAt": "2026-12-22T06:33:58.773Z",
         "hash": "79167861b70f02b57ae46b51209c2ead64999e2e314bf8a18f4997b72d6b5cf1",
         "tokens": [
           {
@@ -227780,8 +227580,8 @@
       "liveCompletedAt": "2026-11-12T07:00:45.434Z",
       "lastChangedAt": "2026-12-08T10:49:02.645Z",
       "latest": {
-        "id": "5e012d4e-6622-4247-a7ed-eb40ca2c7259",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "5f5a6174-d048-4381-b250-5b165eb39bc4",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "c79d4215-7632-4f50-b00d-872fc192fe4a",
         "targetId": "c4fe7b59-3b68-47f8-bbde-6c8701458fac",
         "targetName": "노리2 체크카드(KB Pay)",
@@ -227800,10 +227600,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">노리2 체크카드(KB Pay), 이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 420,
+        "responseMs": 495,
         "errorMessage": null,
-        "comparedCheckId": "5f597710-a592-4610-b4e2-90e57b153943",
-        "comparedAt": "2026-12-20T04:46:43.148Z",
+        "comparedCheckId": "5e012d4e-6622-4247-a7ed-eb40ca2c7259",
+        "comparedAt": "2026-12-21T05:18:49.821Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -227819,11 +227619,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:49.821Z"
+        "createdAt": "2026-12-22T06:34:05.649Z"
       },
       "lastSuccessful": {
-        "checkId": "5e012d4e-6622-4247-a7ed-eb40ca2c7259",
-        "createdAt": "2026-12-21T05:18:49.821Z",
+        "checkId": "5f5a6174-d048-4381-b250-5b165eb39bc4",
+        "createdAt": "2026-12-22T06:34:05.649Z",
         "hash": "1b7781749539e13d2f287214cd47d3585c6a363888b5bd5a32c063020243db2c",
         "tokens": [
           {
@@ -242067,10 +241867,10 @@
     "3506bde9-c822-4be3-9f30-31809737af94": {
       "launchedAt": null,
       "liveCompletedAt": "2026-11-12T07:00:46.915Z",
-      "lastChangedAt": "2026-12-01T15:53:37.172Z",
+      "lastChangedAt": "2026-12-22T06:34:07.543Z",
       "latest": {
-        "id": "2e61bf91-7a68-4150-87cd-e1073d13b671",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "24c766ae-a1a6-45c4-87a3-9e0f2d6674ae",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "3506bde9-c822-4be3-9f30-31809737af94",
         "targetId": "c4fe7b59-3b68-47f8-bbde-6c8701458fac",
         "targetName": "노리2 체크카드(KB Pay)",
@@ -242088,16 +241888,16 @@
         "bodyLiveMarkerFound": true,
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">노리2 체크카드(KB Pay), 이런 분께 추천드려요</h2>",
-        "changeStatus": "UNCHANGED",
-        "responseMs": 433,
+        "changeStatus": "CHANGED",
+        "responseMs": 1946,
         "errorMessage": null,
-        "comparedCheckId": "19f261ce-043d-4ed2-9abd-2ad3afb08d16",
-        "comparedAt": "2026-12-20T04:46:44.334Z",
-        "headAddedCount": 0,
-        "headRemovedCount": 0,
+        "comparedCheckId": "2e61bf91-7a68-4150-87cd-e1073d13b671",
+        "comparedAt": "2026-12-21T05:18:49.963Z",
+        "headAddedCount": 1,
+        "headRemovedCount": 1,
         "bodyAddedCount": 0,
         "bodyRemovedCount": 0,
-        "diffJson": null,
+        "diffJson": "{\"added\":[{\"kind\":\"meta\",\"key\":\"og:url\",\"value\":\"https://m.kbcard.com/cards/check-cards/kb-nori2-check-card-kbpay-type\"}],\"removed\":[{\"kind\":\"meta\",\"key\":\"og:url\",\"value\":\"https://card.kbcard.com/cards/products/check-cards/kb-nori2-check-card-kbpay-type\"}]}",
         "ruleResults": [
           {
             "ruleType": "HTTP_STATUS",
@@ -242108,12 +241908,12 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:49.963Z"
+        "createdAt": "2026-12-22T06:34:07.543Z"
       },
       "lastSuccessful": {
-        "checkId": "2e61bf91-7a68-4150-87cd-e1073d13b671",
-        "createdAt": "2026-12-21T05:18:49.963Z",
-        "hash": "bb179fd9dd82ed7a4d783000384522daf683d0ac74237781b7287b79287979df",
+        "checkId": "24c766ae-a1a6-45c4-87a3-9e0f2d6674ae",
+        "createdAt": "2026-12-22T06:34:07.543Z",
+        "hash": "be717c04ed37c2332bce2b80c50d03310dd7f68f70eb3c3857f2add4cf0e5ad4",
         "tokens": [
           {
             "kind": "title",
@@ -242178,7 +241978,7 @@
           {
             "kind": "meta",
             "key": "og:url",
-            "value": "https://card.kbcard.com/cards/products/check-cards/kb-nori2-check-card-kbpay-type"
+            "value": "https://m.kbcard.com/cards/check-cards/kb-nori2-check-card-kbpay-type"
           },
           {
             "kind": "meta",
@@ -245073,8 +244873,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": null,
       "latest": {
-        "id": "65177ae9-ac55-4de8-87ec-f2776e3c8297",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "719340c4-1585-4a46-9075-f4f0354ff9b6",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "d7ed54fd-b471-4d4e-8c66-f9b1778028d7",
         "targetId": "c5d297d9-5523-49eb-9b65-340e00f4c55c",
         "targetName": "이벤트 9월",
@@ -245093,7 +244893,7 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "NOT_APPLICABLE",
-        "responseMs": 224,
+        "responseMs": 247,
         "errorMessage": null,
         "comparedCheckId": null,
         "comparedAt": null,
@@ -245112,7 +244912,7 @@
             "message": "페이지 오픈 대기 중입니다."
           }
         ],
-        "createdAt": "2026-12-21T05:18:50.880Z"
+        "createdAt": "2026-12-22T06:34:07.732Z"
       },
       "lastSuccessful": null
     },
@@ -245121,8 +244921,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": null,
       "latest": {
-        "id": "e074c2f5-1f5e-42cd-b43c-82554b5766ad",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "8001d622-a1c6-4cac-985e-5a0f2db3d8c7",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "ae8ab9e4-6784-4ab8-a84e-0fa75525d559",
         "targetId": "c5d297d9-5523-49eb-9b65-340e00f4c55c",
         "targetName": "이벤트 9월",
@@ -245141,7 +244941,7 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "NOT_APPLICABLE",
-        "responseMs": 169,
+        "responseMs": 189,
         "errorMessage": null,
         "comparedCheckId": null,
         "comparedAt": null,
@@ -245160,7 +244960,7 @@
             "message": "페이지 오픈 대기 중입니다."
           }
         ],
-        "createdAt": "2026-12-21T05:18:51.049Z"
+        "createdAt": "2026-12-22T06:34:07.732Z"
       },
       "lastSuccessful": null
     },
@@ -245169,8 +244969,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-08T10:49:02.289Z",
       "latest": {
-        "id": "bf594b38-424d-42dc-b9b9-9dbc5de94380",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "51b29869-3027-4206-a54a-2ad407799ecd",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "e2bcd9ac-eaa5-4919-abe7-19c890c2d785",
         "targetId": "c701fd1a-9015-4daf-9039-b987c990c619",
         "targetName": "Youth Club 체크카드",
@@ -245189,10 +244989,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1175,
+        "responseMs": 1986,
         "errorMessage": null,
-        "comparedCheckId": "62bbaff7-9a91-4365-86d0-eab9e4ac406a",
-        "comparedAt": "2026-12-20T04:46:42.983Z",
+        "comparedCheckId": "bf594b38-424d-42dc-b9b9-9dbc5de94380",
+        "comparedAt": "2026-12-21T05:18:50.148Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -245208,11 +245008,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:50.148Z"
+        "createdAt": "2026-12-22T06:34:06.579Z"
       },
       "lastSuccessful": {
-        "checkId": "bf594b38-424d-42dc-b9b9-9dbc5de94380",
-        "createdAt": "2026-12-21T05:18:50.148Z",
+        "checkId": "51b29869-3027-4206-a54a-2ad407799ecd",
+        "createdAt": "2026-12-22T06:34:06.579Z",
         "hash": "8cfb00e67063233ea38fbf401716bea827f785099b64c0a91fca4247a2f36024",
         "tokens": [
           {
@@ -260223,8 +260023,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:36.033Z",
       "latest": {
-        "id": "09c1ff41-e126-49a6-a826-4e29c97da0be",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "6e2f86b6-8107-46c8-b5e7-2ec340fc6da9",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "20e3a981-c6a0-4673-9a6f-5e0241999772",
         "targetId": "c701fd1a-9015-4daf-9039-b987c990c619",
         "targetName": "Youth Club 체크카드",
@@ -260243,10 +260043,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1551,
+        "responseMs": 1084,
         "errorMessage": null,
-        "comparedCheckId": "815b2539-b11b-412c-8c79-6076495c3444",
-        "comparedAt": "2026-12-20T04:46:42.642Z",
+        "comparedCheckId": "09c1ff41-e126-49a6-a826-4e29c97da0be",
+        "comparedAt": "2026-12-21T05:18:50.492Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -260262,11 +260062,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:50.492Z"
+        "createdAt": "2026-12-22T06:34:06.056Z"
       },
       "lastSuccessful": {
-        "checkId": "09c1ff41-e126-49a6-a826-4e29c97da0be",
-        "createdAt": "2026-12-21T05:18:50.492Z",
+        "checkId": "6e2f86b6-8107-46c8-b5e7-2ec340fc6da9",
+        "createdAt": "2026-12-22T06:34:06.056Z",
         "hash": "95ec76425b49a2f8207066b8f390f48a8141d421a305965d0c2a3683c92d3588",
         "tokens": [
           {
@@ -261962,8 +261762,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-08T10:48:59.899Z",
       "latest": {
-        "id": "083c8d86-af61-4cd0-9963-f89469ac42f1",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "21796f9c-0ae3-411e-96b9-d5f65f16ad4e",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "533221ef-199b-4710-b94e-bc3aab4a1c02",
         "targetId": "ccfd1770-4563-4762-823c-5f6aa40a0d3e",
         "targetName": "American Express Blue Card",
@@ -261982,10 +261782,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1061,
+        "responseMs": 871,
         "errorMessage": null,
-        "comparedCheckId": "804bd685-0793-495e-ab32-df9751aa3604",
-        "comparedAt": "2026-12-20T04:46:40.865Z",
+        "comparedCheckId": "083c8d86-af61-4cd0-9963-f89469ac42f1",
+        "comparedAt": "2026-12-21T05:18:48.040Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -262001,11 +261801,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:48.040Z"
+        "createdAt": "2026-12-22T06:34:02.591Z"
       },
       "lastSuccessful": {
-        "checkId": "083c8d86-af61-4cd0-9963-f89469ac42f1",
-        "createdAt": "2026-12-21T05:18:48.040Z",
+        "checkId": "21796f9c-0ae3-411e-96b9-d5f65f16ad4e",
+        "createdAt": "2026-12-22T06:34:02.591Z",
         "hash": "2350cc3de895fa1a0260a005872f8185e7362390fa000335dd4b56e395eb9040",
         "tokens": [
           {
@@ -276251,8 +276051,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:34.192Z",
       "latest": {
-        "id": "7bcf2750-8aaf-4fd4-bce1-1e28d764193c",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "49b580e1-dbf3-4c72-827d-bf5f2608f67e",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "8ea95969-0296-474c-b812-028030be9348",
         "targetId": "ccfd1770-4563-4762-823c-5f6aa40a0d3e",
         "targetName": "American Express Blue Card",
@@ -276271,10 +276071,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 1181,
+        "responseMs": 1049,
         "errorMessage": null,
-        "comparedCheckId": "b53f34de-398b-4b3d-9bfb-63cabbc7e49d",
-        "comparedAt": "2026-12-20T04:46:40.533Z",
+        "comparedCheckId": "7bcf2750-8aaf-4fd4-bce1-1e28d764193c",
+        "comparedAt": "2026-12-21T05:18:48.531Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -276290,11 +276090,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:48.531Z"
+        "createdAt": "2026-12-22T06:34:03.407Z"
       },
       "lastSuccessful": {
-        "checkId": "7bcf2750-8aaf-4fd4-bce1-1e28d764193c",
-        "createdAt": "2026-12-21T05:18:48.531Z",
+        "checkId": "49b580e1-dbf3-4c72-827d-bf5f2608f67e",
+        "createdAt": "2026-12-22T06:34:03.407Z",
         "hash": "996d99310861c2a38c36a2f4edaafb5a5704b94d94fff929e20f6e2537e7d955",
         "tokens": [
           {
@@ -278105,8 +277905,8 @@
       "liveCompletedAt": "2026-09-14T07:48:27.619Z",
       "lastChangedAt": "2026-12-08T10:48:51.418Z",
       "latest": {
-        "id": "c1fce207-6801-4323-8eb2-4ad097130e65",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "509d9b24-81a0-4af4-bfb0-54d33df3a714",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "1a97e3c9-610d-4931-b785-e625c6caf524",
         "targetId": "cd5e3359-d077-44de-b423-490719f8a4c1",
         "targetName": "ALL 카드",
@@ -278125,10 +277925,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">ALL 카드, 이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 2103,
+        "responseMs": 1917,
         "errorMessage": null,
-        "comparedCheckId": "89b37481-bf05-41dc-955f-d1b399515cc3",
-        "comparedAt": "2026-12-20T04:46:33.220Z",
+        "comparedCheckId": "c1fce207-6801-4323-8eb2-4ad097130e65",
+        "comparedAt": "2026-12-21T05:18:41.990Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -278144,11 +277944,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:41.990Z"
+        "createdAt": "2026-12-22T06:33:56.044Z"
       },
       "lastSuccessful": {
-        "checkId": "c1fce207-6801-4323-8eb2-4ad097130e65",
-        "createdAt": "2026-12-21T05:18:41.990Z",
+        "checkId": "509d9b24-81a0-4af4-bfb0-54d33df3a714",
+        "createdAt": "2026-12-22T06:33:56.044Z",
         "hash": "b7249659db9c44e86e39dd571bc6125af9003464172adce17ffb4f95bb279997",
         "tokens": [
           {
@@ -291719,8 +291519,8 @@
       "liveCompletedAt": "2026-09-14T07:48:27.840Z",
       "lastChangedAt": "2026-12-19T04:56:40.056Z",
       "latest": {
-        "id": "e91ff8a3-41ae-41da-9518-71027469a53e",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "ee7e8eaa-f4c8-49f8-8682-ebc9b14e7f8d",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "cf2d0df6-8b68-49e1-8346-7762096c49ee",
         "targetId": "cd5e3359-d077-44de-b423-490719f8a4c1",
         "targetName": "ALL 카드",
@@ -291739,10 +291539,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">ALL 카드, <br>이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 1825,
+        "responseMs": 1231,
         "errorMessage": null,
-        "comparedCheckId": "583a52a7-dc64-431b-beb4-092303c2e658",
-        "comparedAt": "2026-12-20T04:46:33.800Z",
+        "comparedCheckId": "e91ff8a3-41ae-41da-9518-71027469a53e",
+        "comparedAt": "2026-12-21T05:18:41.639Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -291758,11 +291558,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:41.639Z"
+        "createdAt": "2026-12-22T06:33:55.361Z"
       },
       "lastSuccessful": {
-        "checkId": "e91ff8a3-41ae-41da-9518-71027469a53e",
-        "createdAt": "2026-12-21T05:18:41.639Z",
+        "checkId": "ee7e8eaa-f4c8-49f8-8682-ebc9b14e7f8d",
+        "createdAt": "2026-12-22T06:33:55.361Z",
         "hash": "681cd6dba98407330236d7e6b1c5fa0059d38120d76225954094020b4c96ae68",
         "tokens": [
           {
@@ -294056,10 +293856,10 @@
     "613d02c9-fc0b-4d8d-9a08-517e588ed948": {
       "launchedAt": null,
       "liveCompletedAt": null,
-      "lastChangedAt": "2026-12-08T10:48:55.472Z",
+      "lastChangedAt": "2026-12-22T06:33:59.307Z",
       "latest": {
-        "id": "f4a47a0c-ee71-458e-b4c1-bd58fc553fce",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "efa0498d-6aa6-4367-b1f0-339c11d647a8",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "613d02c9-fc0b-4d8d-9a08-517e588ed948",
         "targetId": "d8815c97-3344-4821-8372-32ff769c023b",
         "targetName": "NEED Pay 카드",
@@ -294077,16 +293877,16 @@
         "bodyLiveMarkerFound": false,
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
-        "changeStatus": "UNCHANGED",
-        "responseMs": 941,
+        "changeStatus": "CHANGED",
+        "responseMs": 443,
         "errorMessage": null,
-        "comparedCheckId": "bd90f0b7-078c-467f-868c-b7d8109cfdb8",
-        "comparedAt": "2026-12-20T04:46:37.963Z",
+        "comparedCheckId": "f4a47a0c-ee71-458e-b4c1-bd58fc553fce",
+        "comparedAt": "2026-12-21T05:18:45.248Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
-        "bodyRemovedCount": 0,
-        "diffJson": null,
+        "bodyRemovedCount": 5,
+        "diffJson": "{\"added\":[],\"removed\":[{\"kind\":\"text\",\"key\":\"li\",\"value\":\"대중교통 환급 지원\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"대중교통 환급 지원\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"}]}",
         "ruleResults": [
           {
             "ruleType": "HTTP_STATUS",
@@ -294097,12 +293897,12 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:45.248Z"
+        "createdAt": "2026-12-22T06:33:59.307Z"
       },
       "lastSuccessful": {
-        "checkId": "f4a47a0c-ee71-458e-b4c1-bd58fc553fce",
-        "createdAt": "2026-12-21T05:18:45.248Z",
-        "hash": "ce8485e85dd00923a9568e0767165fb1a7ae59193b6d113d07a074d86ed237cc",
+        "checkId": "efa0498d-6aa6-4367-b1f0-339c11d647a8",
+        "createdAt": "2026-12-22T06:33:59.307Z",
+        "hash": "24d684b2b2075f0ec1b249a4ee732c281e3aef2b2fb628294d27f41bf81668e7",
         "tokens": [
           {
             "kind": "title",
@@ -295468,11 +295268,6 @@
             "kind": "text",
             "key": "li",
             "value": "고유가 피해지원금"
-          },
-          {
-            "kind": "text",
-            "key": "li",
-            "value": "대중교통 환급 지원"
           },
           {
             "kind": "text",
@@ -297508,11 +297303,6 @@
             "kind": "text",
             "key": "li",
             "value": "고유가 피해지원금"
-          },
-          {
-            "kind": "text",
-            "key": "li",
-            "value": "대중교통 환급 지원"
           },
           {
             "kind": "text",
@@ -303471,16 +303261,6 @@
           },
           {
             "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
-          },
-          {
-            "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
-          },
-          {
-            "kind": "link",
             "key": "소상공인 경영안정 바우처",
             "value": "https://card.kbcard.com/BON/DVIEW/HBGV0801"
           },
@@ -305923,11 +305703,6 @@
             "kind": "link",
             "key": "고유가 피해지원금",
             "value": "https://card.kbcard.com/BON/DVIEW/HBGV1103"
-          },
-          {
-            "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
           },
           {
             "kind": "link",
@@ -308522,8 +308297,8 @@
       "liveCompletedAt": null,
       "lastChangedAt": "2026-12-01T15:53:31.691Z",
       "latest": {
-        "id": "3701f784-6618-4293-9f58-a702a233910a",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "25d2d486-3ddd-4eb0-9d9f-d77616a974a0",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "d137fd1e-c1dd-4841-8f54-32513292cd5a",
         "targetId": "d8815c97-3344-4821-8372-32ff769c023b",
         "targetName": "NEED Pay 카드",
@@ -308542,10 +308317,10 @@
         "headLiveMarkerHtml": null,
         "bodyLiveMarkerHtml": null,
         "changeStatus": "UNCHANGED",
-        "responseMs": 937,
+        "responseMs": 1516,
         "errorMessage": null,
-        "comparedCheckId": "70d9f4fb-b906-4a1c-9dc2-d61a46cb87f2",
-        "comparedAt": "2026-12-20T04:46:37.142Z",
+        "comparedCheckId": "3701f784-6618-4293-9f58-a702a233910a",
+        "comparedAt": "2026-12-21T05:18:45.482Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -308561,11 +308336,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:45.482Z"
+        "createdAt": "2026-12-22T06:34:00.399Z"
       },
       "lastSuccessful": {
-        "checkId": "3701f784-6618-4293-9f58-a702a233910a",
-        "createdAt": "2026-12-21T05:18:45.482Z",
+        "checkId": "25d2d486-3ddd-4eb0-9d9f-d77616a974a0",
+        "createdAt": "2026-12-22T06:34:00.399Z",
         "hash": "e91c4af2a131ee23c5c7b776480492e2ee0254a6d9501a3f2a2a8247ab69f496",
         "tokens": [
           {
@@ -310476,8 +310251,8 @@
       "liveCompletedAt": "2026-11-12T07:00:37.742Z",
       "lastChangedAt": "2026-12-08T10:48:53.826Z",
       "latest": {
-        "id": "888bee4b-7551-4974-b7c0-22ba6c89a2cf",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "14eabf86-2070-4e0e-8649-9533c1fbc997",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "6a0d6408-1c23-4f3b-9f75-2d84729915fa",
         "targetId": "efb1d0e6-0aeb-4093-84a7-6aed0179f41e",
         "targetName": "YOU Wish 카드",
@@ -310496,10 +310271,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\">",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">YOU Wish 카드, 이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 807,
+        "responseMs": 1111,
         "errorMessage": null,
-        "comparedCheckId": "d58c49dc-0159-4089-8d8c-87941c49a944",
-        "comparedAt": "2026-12-20T04:46:35.101Z",
+        "comparedCheckId": "888bee4b-7551-4974-b7c0-22ba6c89a2cf",
+        "comparedAt": "2026-12-21T05:18:43.546Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -310515,11 +310290,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:43.546Z"
+        "createdAt": "2026-12-22T06:33:57.745Z"
       },
       "lastSuccessful": {
-        "checkId": "888bee4b-7551-4974-b7c0-22ba6c89a2cf",
-        "createdAt": "2026-12-21T05:18:43.546Z",
+        "checkId": "14eabf86-2070-4e0e-8649-9533c1fbc997",
+        "createdAt": "2026-12-22T06:33:57.745Z",
         "hash": "a40b2f57aa632803c9162e504d1bd7576c1b2ed800c4f38b451645813866a4bd",
         "tokens": [
           {
@@ -324478,10 +324253,10 @@
     "c159409a-cc42-4ae1-b6a3-9a5fc6e4b6c0": {
       "launchedAt": null,
       "liveCompletedAt": "2026-11-12T07:00:38.629Z",
-      "lastChangedAt": "2026-12-01T15:53:29.318Z",
+      "lastChangedAt": "2026-12-22T06:33:57.920Z",
       "latest": {
-        "id": "c07650d1-b5c2-4c60-bdc9-67aa77a7531e",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "e524409a-829a-4c6b-b66f-9e7b3e5a4f30",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "c159409a-cc42-4ae1-b6a3-9a5fc6e4b6c0",
         "targetId": "efb1d0e6-0aeb-4093-84a7-6aed0179f41e",
         "targetName": "YOU Wish 카드",
@@ -324499,16 +324274,16 @@
         "bodyLiveMarkerFound": true,
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\">",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">YOU Wish 카드, 이런 분께 추천드려요</h2>",
-        "changeStatus": "UNCHANGED",
-        "responseMs": 912,
+        "changeStatus": "CHANGED",
+        "responseMs": 1169,
         "errorMessage": null,
-        "comparedCheckId": "1d4f1680-a330-4ed4-9b7a-8e6381ae7066",
-        "comparedAt": "2026-12-20T04:46:35.722Z",
-        "headAddedCount": 0,
-        "headRemovedCount": 0,
+        "comparedCheckId": "c07650d1-b5c2-4c60-bdc9-67aa77a7531e",
+        "comparedAt": "2026-12-21T05:18:43.620Z",
+        "headAddedCount": 1,
+        "headRemovedCount": 1,
         "bodyAddedCount": 0,
         "bodyRemovedCount": 0,
-        "diffJson": null,
+        "diffJson": "{\"added\":[{\"kind\":\"meta\",\"key\":\"og:url\",\"value\":\"https://m.kbcard.com/cards/credit-cards/kb-you-wish-card\"}],\"removed\":[{\"kind\":\"meta\",\"key\":\"og:url\",\"value\":\"https://card.kbcard.com/cards/products/credit-cards/kb-you-wish-card\"}]}",
         "ruleResults": [
           {
             "ruleType": "HTTP_STATUS",
@@ -324519,12 +324294,12 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:43.620Z"
+        "createdAt": "2026-12-22T06:33:57.920Z"
       },
       "lastSuccessful": {
-        "checkId": "c07650d1-b5c2-4c60-bdc9-67aa77a7531e",
-        "createdAt": "2026-12-21T05:18:43.620Z",
-        "hash": "675ab333d6b0622cbc66b10748b0c19190e52b6d0e12df7d0e3cd7879e8b4089",
+        "checkId": "e524409a-829a-4c6b-b66f-9e7b3e5a4f30",
+        "createdAt": "2026-12-22T06:33:57.920Z",
+        "hash": "4f3388970cb89fa34c91b7a89e4d7f08c862724f7ab7d6b27f246cfa57fdf584",
         "tokens": [
           {
             "kind": "title",
@@ -324589,7 +324364,7 @@
           {
             "kind": "meta",
             "key": "og:url",
-            "value": "https://card.kbcard.com/cards/products/credit-cards/kb-you-wish-card"
+            "value": "https://m.kbcard.com/cards/credit-cards/kb-you-wish-card"
           },
           {
             "kind": "meta",
@@ -327224,8 +326999,8 @@
       "liveCompletedAt": "2026-11-19T07:13:20.994Z",
       "lastChangedAt": "2026-12-08T10:48:53.082Z",
       "latest": {
-        "id": "ba265a89-a810-4f03-a75f-0b8acf494c0b",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "88bfe6ff-2f99-401e-b4c1-3b707474dd23",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "14bafd44-2782-4968-911b-291d2acd502e",
         "targetId": "f76ab7ec-2473-4bff-8a31-d6d4e7dbe21d",
         "targetName": "YOU With 카드",
@@ -327244,10 +327019,10 @@
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">YOU With 카드, 이런 분께 추천드려요</h2>",
         "changeStatus": "UNCHANGED",
-        "responseMs": 876,
+        "responseMs": 1119,
         "errorMessage": null,
-        "comparedCheckId": "98d73b09-9510-4a50-bb93-f1f0f2f22179",
-        "comparedAt": "2026-12-20T04:46:35.414Z",
+        "comparedCheckId": "ba265a89-a810-4f03-a75f-0b8acf494c0b",
+        "comparedAt": "2026-12-21T05:18:42.964Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
@@ -327263,11 +327038,11 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:42.964Z"
+        "createdAt": "2026-12-22T06:33:57.262Z"
       },
       "lastSuccessful": {
-        "checkId": "ba265a89-a810-4f03-a75f-0b8acf494c0b",
-        "createdAt": "2026-12-21T05:18:42.964Z",
+        "checkId": "88bfe6ff-2f99-401e-b4c1-3b707474dd23",
+        "createdAt": "2026-12-22T06:33:57.262Z",
         "hash": "83e9a988bf7e6553d54e0d4e4d6fbbeff6619263c1a97610b22c3c5d24f1369c",
         "tokens": [
           {
@@ -341441,10 +341216,10 @@
     "446222ae-cda3-454a-9e38-96d18f5cf725": {
       "launchedAt": null,
       "liveCompletedAt": "2026-11-19T07:13:22.191Z",
-      "lastChangedAt": "2026-12-01T15:53:28.286Z",
+      "lastChangedAt": "2026-12-22T06:33:56.721Z",
       "latest": {
-        "id": "e3196808-6208-4b2e-895a-b9195dced017",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "5f17ed24-9955-452f-82a5-a9ed70b15643",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "446222ae-cda3-454a-9e38-96d18f5cf725",
         "targetId": "f76ab7ec-2473-4bff-8a31-d6d4e7dbe21d",
         "targetName": "YOU With 카드",
@@ -341462,16 +341237,16 @@
         "bodyLiveMarkerFound": true,
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">YOU With 카드, <br>이런 분께 추천드려요</h2>",
-        "changeStatus": "UNCHANGED",
-        "responseMs": 472,
+        "changeStatus": "CHANGED",
+        "responseMs": 557,
         "errorMessage": null,
-        "comparedCheckId": "47007486-baf0-4bbf-96a2-d285486338d3",
-        "comparedAt": "2026-12-20T04:46:35.839Z",
-        "headAddedCount": 0,
-        "headRemovedCount": 0,
+        "comparedCheckId": "e3196808-6208-4b2e-895a-b9195dced017",
+        "comparedAt": "2026-12-21T05:18:42.638Z",
+        "headAddedCount": 1,
+        "headRemovedCount": 1,
         "bodyAddedCount": 0,
         "bodyRemovedCount": 0,
-        "diffJson": null,
+        "diffJson": "{\"added\":[{\"kind\":\"meta\",\"key\":\"og:url\",\"value\":\"https://m.kbcard.com/cards/credit-cards/kb-you-with-card\"}],\"removed\":[{\"kind\":\"meta\",\"key\":\"og:url\",\"value\":\"https://card.kbcard.com/cards/products/credit-cards/kb-you-with-card\"}]}",
         "ruleResults": [
           {
             "ruleType": "HTTP_STATUS",
@@ -341482,12 +341257,12 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:42.638Z"
+        "createdAt": "2026-12-22T06:33:56.721Z"
       },
       "lastSuccessful": {
-        "checkId": "e3196808-6208-4b2e-895a-b9195dced017",
-        "createdAt": "2026-12-21T05:18:42.638Z",
-        "hash": "3d4bec50f9d7dd5d2d0914fd1ac178ddd3b96287f24f1757230f98f7d16b5804",
+        "checkId": "5f17ed24-9955-452f-82a5-a9ed70b15643",
+        "createdAt": "2026-12-22T06:33:56.721Z",
+        "hash": "36c8071aee467d941b3464409030cf8e2739461551bbba60a36b35fe0a462a7d",
         "tokens": [
           {
             "kind": "title",
@@ -341552,7 +341327,7 @@
           {
             "kind": "meta",
             "key": "og:url",
-            "value": "https://card.kbcard.com/cards/products/credit-cards/kb-you-with-card"
+            "value": "https://m.kbcard.com/cards/credit-cards/kb-you-with-card"
           },
           {
             "kind": "meta",
@@ -344370,10 +344145,10 @@
     "01b3f6d5-d2f3-46f9-b9dd-9fb1e43d30a4": {
       "launchedAt": null,
       "liveCompletedAt": "2026-11-12T07:00:42.260Z",
-      "lastChangedAt": "2026-12-08T10:48:58.547Z",
+      "lastChangedAt": "2026-12-22T06:34:02.926Z",
       "latest": {
-        "id": "261bf09f-c862-42d8-9c70-8c4286149fe6",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "7034949a-0fe3-4e30-8f93-f06cbbdb4694",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "01b3f6d5-d2f3-46f9-b9dd-9fb1e43d30a4",
         "targetId": "ffce3167-72d1-488c-ab2e-f65d740df310",
         "targetName": "스카이패스 티타늄카드",
@@ -344391,16 +344166,16 @@
         "bodyLiveMarkerFound": true,
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">스카이패스 티타늄카드, 이런 분께 추천드려요</h2>",
-        "changeStatus": "UNCHANGED",
-        "responseMs": 1090,
+        "changeStatus": "CHANGED",
+        "responseMs": 1930,
         "errorMessage": null,
-        "comparedCheckId": "0ad4aea4-37f9-4d01-b920-d7f32fb12a29",
-        "comparedAt": "2026-12-20T04:46:40.495Z",
+        "comparedCheckId": "261bf09f-c862-42d8-9c70-8c4286149fe6",
+        "comparedAt": "2026-12-21T05:18:47.804Z",
         "headAddedCount": 0,
         "headRemovedCount": 0,
         "bodyAddedCount": 0,
-        "bodyRemovedCount": 0,
-        "diffJson": null,
+        "bodyRemovedCount": 5,
+        "diffJson": "{\"added\":[],\"removed\":[{\"kind\":\"text\",\"key\":\"li\",\"value\":\"대중교통 환급 지원\"},{\"kind\":\"text\",\"key\":\"li\",\"value\":\"대중교통 환급 지원\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"},{\"kind\":\"link\",\"key\":\"대중교통 환급 지원\",\"value\":\"https://card.kbcard.com/BON/DVIEW/HBGV1102\"}]}",
         "ruleResults": [
           {
             "ruleType": "HTTP_STATUS",
@@ -344411,12 +344186,12 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:47.804Z"
+        "createdAt": "2026-12-22T06:34:02.926Z"
       },
       "lastSuccessful": {
-        "checkId": "261bf09f-c862-42d8-9c70-8c4286149fe6",
-        "createdAt": "2026-12-21T05:18:47.804Z",
-        "hash": "9389dfff110b1e2e1402c3f3dde087bc5c5c5bb9dc336dd00d12ba5b24ef642c",
+        "checkId": "7034949a-0fe3-4e30-8f93-f06cbbdb4694",
+        "createdAt": "2026-12-22T06:34:02.926Z",
+        "hash": "82f265681cba7b3c128f4463ac1e444cf3a70c58c1a6e2285e30dda7d0118878",
         "tokens": [
           {
             "kind": "title",
@@ -345817,11 +345592,6 @@
             "kind": "text",
             "key": "li",
             "value": "고유가 피해지원금"
-          },
-          {
-            "kind": "text",
-            "key": "li",
-            "value": "대중교통 환급 지원"
           },
           {
             "kind": "text",
@@ -347857,11 +347627,6 @@
             "kind": "text",
             "key": "li",
             "value": "고유가 피해지원금"
-          },
-          {
-            "kind": "text",
-            "key": "li",
-            "value": "대중교통 환급 지원"
           },
           {
             "kind": "text",
@@ -353125,16 +352890,6 @@
           },
           {
             "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
-          },
-          {
-            "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
-          },
-          {
-            "kind": "link",
             "key": "소상공인 경영안정 바우처",
             "value": "https://card.kbcard.com/BON/DVIEW/HBGV0801"
           },
@@ -355577,11 +355332,6 @@
             "kind": "link",
             "key": "고유가 피해지원금",
             "value": "https://card.kbcard.com/BON/DVIEW/HBGV1103"
-          },
-          {
-            "kind": "link",
-            "key": "대중교통 환급 지원",
-            "value": "https://card.kbcard.com/BON/DVIEW/HBGV1102"
           },
           {
             "kind": "link",
@@ -358054,10 +357804,10 @@
     "57a99be1-efa7-46ec-85b1-ffa0cbcbfc2a": {
       "launchedAt": null,
       "liveCompletedAt": "2026-11-12T07:00:43.229Z",
-      "lastChangedAt": "2026-12-01T15:53:33.359Z",
+      "lastChangedAt": "2026-12-22T06:34:03.375Z",
       "latest": {
-        "id": "3025fee7-d74c-402f-a93d-460bec64d1be",
-        "runId": "89156544-9608-4841-97aa-2d2abcfa9f72",
+        "id": "9dbaebbd-f4d1-42aa-a977-0e6376948f4c",
+        "runId": "9a9ec82c-1be9-45e5-b9f7-75db916ca6d0",
         "endpointId": "57a99be1-efa7-46ec-85b1-ffa0cbcbfc2a",
         "targetId": "ffce3167-72d1-488c-ab2e-f65d740df310",
         "targetName": "스카이패스 티타늄카드",
@@ -358075,16 +357825,16 @@
         "bodyLiveMarkerFound": true,
         "headLiveMarkerHtml": "<meta property=\"og:site_name\" content=\"KB국민카드\" />",
         "bodyLiveMarkerHtml": "<h2 class=\"tit tit--h2\">스카이패스 티타늄카드, 이런 분께 추천드려요</h2>",
-        "changeStatus": "UNCHANGED",
-        "responseMs": 610,
+        "changeStatus": "CHANGED",
+        "responseMs": 1993,
         "errorMessage": null,
-        "comparedCheckId": "d4b0ccda-e07f-4452-9e0a-0c874852898c",
-        "comparedAt": "2026-12-20T04:46:40.391Z",
-        "headAddedCount": 0,
-        "headRemovedCount": 0,
+        "comparedCheckId": "3025fee7-d74c-402f-a93d-460bec64d1be",
+        "comparedAt": "2026-12-21T05:18:47.328Z",
+        "headAddedCount": 1,
+        "headRemovedCount": 1,
         "bodyAddedCount": 0,
         "bodyRemovedCount": 0,
-        "diffJson": null,
+        "diffJson": "{\"added\":[{\"kind\":\"meta\",\"key\":\"og:url\",\"value\":\"https://m.kbcard.com/cards/credit-cards/kb-skypass-titanium-card\"}],\"removed\":[{\"kind\":\"meta\",\"key\":\"og:url\",\"value\":\"https://card.kbcard.com/cards/products/credit-cards/kb-skypass-titanium-card\"}]}",
         "ruleResults": [
           {
             "ruleType": "HTTP_STATUS",
@@ -358095,12 +357845,12 @@
             "message": null
           }
         ],
-        "createdAt": "2026-12-21T05:18:47.328Z"
+        "createdAt": "2026-12-22T06:34:03.375Z"
       },
       "lastSuccessful": {
-        "checkId": "3025fee7-d74c-402f-a93d-460bec64d1be",
-        "createdAt": "2026-12-21T05:18:47.328Z",
-        "hash": "147e6f7678b990b967adb0902cfc7b662b0ffeb2ef421fbce22f70c954e5aabd",
+        "checkId": "9dbaebbd-f4d1-42aa-a977-0e6376948f4c",
+        "createdAt": "2026-12-22T06:34:03.375Z",
+        "hash": "d646d2d61fe81af5a5616e4ce1c1908491cfef35a4c765ac65de2dae70ba5d1d",
         "tokens": [
           {
             "kind": "title",
@@ -358165,7 +357915,7 @@
           {
             "kind": "meta",
             "key": "og:url",
-            "value": "https://card.kbcard.com/cards/products/credit-cards/kb-skypass-titanium-card"
+            "value": "https://m.kbcard.com/cards/credit-cards/kb-skypass-titanium-card"
           },
           {
             "kind": "meta",
